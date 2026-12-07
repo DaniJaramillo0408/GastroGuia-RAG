@@ -96,3 +96,16 @@ def historial(user_id: str, limite: int = 10):
     consultas = list(db.consultas.find({"user_id": uid}).sort("fecha", -1).limit(limite))
     return s.a_json({"usuario": u["nombre"], "historial_embebido": u["historial_consultas"][-limite:],
                      "consultas": consultas})
+
+from fastapi import UploadFile, File
+import base64
+
+
+@app.post("/search/imagen")
+async def buscar_por_imagen(archivo: UploadFile = File(...), k: int = 3, user_id: Optional[str] = None):
+    uid = usuario(user_id)
+    contenido = await archivo.read()
+    res = s.buscar_imagenes(k, imagen_b64=base64.b64encode(contenido).decode())
+    s.registrar_consulta(uid, f"(imagen de referencia: {archivo.filename})", "imagen", k, res,
+                         None, s.MODELOS["imagen"], {})
+    return {"tipo": "imagen", "total": len(res), "resultados": s.a_json(res)}
