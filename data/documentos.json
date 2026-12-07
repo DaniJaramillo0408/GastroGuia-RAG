@@ -1,0 +1,2487 @@
+[
+  {
+    "titulo": "Hamburguesa clásica: descripción",
+    "idioma": "es",
+    "fecha": "2025-01-15T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Hamburguesa clásica es uno de los productos de la categoría hamburguesas del restaurante. Se prepara con carne de res, pan brioche, queso cheddar, lechuga y tomate. Entre sus ingredientes principales destaca carne de res. Su tiempo de preparación aproximado es de 15 minutos. El precio de referencia es de 24.000 pesos colombianos. Se sirve caliente, recién armada y acompañada de papas fritas. Según la receta base, este producto incluye ingredientes de origen animal. Según la receta base, contiene gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "hamburguesa",
+        "hamburguesas",
+        "menu"
+      ],
+      "clave": "hamburguesa_clasica:descripcion:es",
+      "slug": "hamburguesa_clasica",
+      "producto": "Hamburguesa clásica",
+      "tipo": "descripcion",
+      "categoria_menu": "hamburguesas"
+    }
+  },
+  {
+    "titulo": "Hamburguesa clásica: ingredientes",
+    "idioma": "es",
+    "fecha": "2025-01-20T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Hamburguesa clásica. La receta base lleva carne de res, pan brioche, queso cheddar, lechuga y tomate. Se usa carne de res como parte de la preparación de Hamburguesa clásica. Se usa pan brioche como parte de la preparación de Hamburguesa clásica. Se usa queso cheddar como parte de la preparación de Hamburguesa clásica. Se usa lechuga como parte de la preparación de Hamburguesa clásica. Se usa tomate como parte de la preparación de Hamburguesa clásica. Contiene lácteos según la receta base. Para retirar un ingrediente como tomate se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "hamburguesa",
+        "hamburguesas",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "hamburguesa_clasica:ingredientes:es",
+      "slug": "hamburguesa_clasica",
+      "producto": "Hamburguesa clásica",
+      "tipo": "ingredientes",
+      "categoria_menu": "hamburguesas"
+    }
+  },
+  {
+    "titulo": "Hamburguesa clásica: preparación",
+    "idioma": "es",
+    "fecha": "2025-01-25T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Hamburguesa clásica. El tiempo estimado de preparación es de 15 minutos. Los ingredientes principales que se alistan son carne de res, pan brioche, queso cheddar, lechuga y tomate. La carne se sazona con sal y pimienta y se cocina en plancha caliente por ambos lados. El pan se tuesta ligeramente para conservar su textura. Los vegetales se lavan y se cortan justo antes de armar el plato. Al final se arma por capas y se sirve de inmediato. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "hamburguesa",
+        "hamburguesas",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "hamburguesa_clasica:preparacion:es",
+      "slug": "hamburguesa_clasica",
+      "producto": "Hamburguesa clásica",
+      "tipo": "preparacion",
+      "categoria_menu": "hamburguesas"
+    }
+  },
+  {
+    "titulo": "Hamburguesa clásica: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2025-01-30T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Hamburguesa clásica. ¿Qué ingredientes tiene Hamburguesa clásica? Respuesta: lleva carne de res, pan brioche, queso cheddar, lechuga y tomate. ¿Cuánto tarda en prepararse Hamburguesa clásica? Respuesta: tarda aproximadamente 15 minutos. ¿Cuánto cuesta Hamburguesa clásica? Respuesta: el precio de referencia es de 24.000 pesos colombianos. ¿Hamburguesa clásica es apto para vegetarianos? Respuesta: No, la receta base incluye ingredientes de origen animal. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "hamburguesa",
+        "hamburguesas",
+        "menu",
+        "faq"
+      ],
+      "clave": "hamburguesa_clasica:faq:es",
+      "slug": "hamburguesa_clasica",
+      "producto": "Hamburguesa clásica",
+      "tipo": "faq",
+      "categoria_menu": "hamburguesas"
+    }
+  },
+  {
+    "titulo": "Hamburguesa BBQ: descripción",
+    "idioma": "es",
+    "fecha": "2025-02-04T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Hamburguesa BBQ es uno de los productos de la categoría hamburguesas del restaurante. Se prepara con carne de res, pan brioche, tocineta, cebolla caramelizada y salsa BBQ. Entre sus ingredientes principales destaca carne de res. Su tiempo de preparación aproximado es de 18 minutos. El precio de referencia es de 27.000 pesos colombianos. Se sirve caliente, recién armada y acompañada de papas fritas. Según la receta base, este producto incluye ingredientes de origen animal. Según la receta base, contiene gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "hamburguesa",
+        "hamburguesas",
+        "menu"
+      ],
+      "clave": "hamburguesa_bbq:descripcion:es",
+      "slug": "hamburguesa_bbq",
+      "producto": "Hamburguesa BBQ",
+      "tipo": "descripcion",
+      "categoria_menu": "hamburguesas"
+    }
+  },
+  {
+    "titulo": "Hamburguesa BBQ: ingredientes",
+    "idioma": "es",
+    "fecha": "2025-02-09T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Hamburguesa BBQ. La receta base lleva carne de res, pan brioche, tocineta, cebolla caramelizada y salsa BBQ. Se usa carne de res como parte de la preparación de Hamburguesa BBQ. Se usa pan brioche como parte de la preparación de Hamburguesa BBQ. Se usa tocineta como parte de la preparación de Hamburguesa BBQ. Se usa cebolla caramelizada como parte de la preparación de Hamburguesa BBQ. Se usa salsa BBQ como parte de la preparación de Hamburguesa BBQ. No lleva lácteos según la receta base. Para retirar un ingrediente como salsa BBQ se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "hamburguesa",
+        "hamburguesas",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "hamburguesa_bbq:ingredientes:es",
+      "slug": "hamburguesa_bbq",
+      "producto": "Hamburguesa BBQ",
+      "tipo": "ingredientes",
+      "categoria_menu": "hamburguesas"
+    }
+  },
+  {
+    "titulo": "Hamburguesa BBQ: preparación",
+    "idioma": "es",
+    "fecha": "2025-02-14T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Hamburguesa BBQ. El tiempo estimado de preparación es de 18 minutos. Los ingredientes principales que se alistan son carne de res, pan brioche, tocineta, cebolla caramelizada y salsa BBQ. La carne se sazona con sal y pimienta y se cocina en plancha caliente por ambos lados. El pan se tuesta ligeramente para conservar su textura. Los vegetales se lavan y se cortan justo antes de armar el plato. Al final se arma por capas y se sirve de inmediato. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "hamburguesa",
+        "hamburguesas",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "hamburguesa_bbq:preparacion:es",
+      "slug": "hamburguesa_bbq",
+      "producto": "Hamburguesa BBQ",
+      "tipo": "preparacion",
+      "categoria_menu": "hamburguesas"
+    }
+  },
+  {
+    "titulo": "Hamburguesa BBQ: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2025-02-19T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Hamburguesa BBQ. ¿Qué ingredientes tiene Hamburguesa BBQ? Respuesta: lleva carne de res, pan brioche, tocineta, cebolla caramelizada y salsa BBQ. ¿Cuánto tarda en prepararse Hamburguesa BBQ? Respuesta: tarda aproximadamente 18 minutos. ¿Cuánto cuesta Hamburguesa BBQ? Respuesta: el precio de referencia es de 27.000 pesos colombianos. ¿Hamburguesa BBQ es apto para vegetarianos? Respuesta: No, la receta base incluye ingredientes de origen animal. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "hamburguesa",
+        "hamburguesas",
+        "menu",
+        "faq"
+      ],
+      "clave": "hamburguesa_bbq:faq:es",
+      "slug": "hamburguesa_bbq",
+      "producto": "Hamburguesa BBQ",
+      "tipo": "faq",
+      "categoria_menu": "hamburguesas"
+    }
+  },
+  {
+    "titulo": "Hamburguesa vegetariana: descripción",
+    "idioma": "es",
+    "fecha": "2025-02-24T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Hamburguesa vegetariana es uno de los productos de la categoría hamburguesas del restaurante. Se prepara con pasta de garbanzo, pan integral, aguacate, lechuga y tomate. Entre sus ingredientes principales destaca pasta de garbanzo. Su tiempo de preparación aproximado es de 15 minutos. El precio de referencia es de 23.000 pesos colombianos. Se sirve caliente, recién armada y acompañada de papas fritas. Según la receta base, este producto no incluye carne ni pescado. Según la receta base, contiene gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "hamburguesa",
+        "hamburguesas",
+        "menu"
+      ],
+      "clave": "hamburguesa_vegetariana:descripcion:es",
+      "slug": "hamburguesa_vegetariana",
+      "producto": "Hamburguesa vegetariana",
+      "tipo": "descripcion",
+      "categoria_menu": "hamburguesas"
+    }
+  },
+  {
+    "titulo": "Hamburguesa vegetariana: ingredientes",
+    "idioma": "es",
+    "fecha": "2025-03-01T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Hamburguesa vegetariana. La receta base lleva pasta de garbanzo, pan integral, aguacate, lechuga y tomate. Se usa pasta de garbanzo como parte de la preparación de Hamburguesa vegetariana. Se usa pan integral como parte de la preparación de Hamburguesa vegetariana. Se usa aguacate como parte de la preparación de Hamburguesa vegetariana. Se usa lechuga como parte de la preparación de Hamburguesa vegetariana. Se usa tomate como parte de la preparación de Hamburguesa vegetariana. No lleva lácteos según la receta base. Para retirar un ingrediente como tomate se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "hamburguesa",
+        "hamburguesas",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "hamburguesa_vegetariana:ingredientes:es",
+      "slug": "hamburguesa_vegetariana",
+      "producto": "Hamburguesa vegetariana",
+      "tipo": "ingredientes",
+      "categoria_menu": "hamburguesas"
+    }
+  },
+  {
+    "titulo": "Hamburguesa vegetariana: preparación",
+    "idioma": "es",
+    "fecha": "2025-03-06T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Hamburguesa vegetariana. El tiempo estimado de preparación es de 15 minutos. Los ingredientes principales que se alistan son pasta de garbanzo, pan integral, aguacate, lechuga y tomate. La carne se sazona con sal y pimienta y se cocina en plancha caliente por ambos lados. El pan se tuesta ligeramente para conservar su textura. Los vegetales se lavan y se cortan justo antes de armar el plato. Al final se arma por capas y se sirve de inmediato. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "hamburguesa",
+        "hamburguesas",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "hamburguesa_vegetariana:preparacion:es",
+      "slug": "hamburguesa_vegetariana",
+      "producto": "Hamburguesa vegetariana",
+      "tipo": "preparacion",
+      "categoria_menu": "hamburguesas"
+    }
+  },
+  {
+    "titulo": "Hamburguesa vegetariana: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2025-03-11T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Hamburguesa vegetariana. ¿Qué ingredientes tiene Hamburguesa vegetariana? Respuesta: lleva pasta de garbanzo, pan integral, aguacate, lechuga y tomate. ¿Cuánto tarda en prepararse Hamburguesa vegetariana? Respuesta: tarda aproximadamente 15 minutos. ¿Cuánto cuesta Hamburguesa vegetariana? Respuesta: el precio de referencia es de 23.000 pesos colombianos. ¿Hamburguesa vegetariana es apto para vegetarianos? Respuesta: Sí, según la receta base no incluye carne ni pescado. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "hamburguesa",
+        "hamburguesas",
+        "menu",
+        "faq"
+      ],
+      "clave": "hamburguesa_vegetariana:faq:es",
+      "slug": "hamburguesa_vegetariana",
+      "producto": "Hamburguesa vegetariana",
+      "tipo": "faq",
+      "categoria_menu": "hamburguesas"
+    }
+  },
+  {
+    "titulo": "Pizza margarita: descripción",
+    "idioma": "es",
+    "fecha": "2025-03-16T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Pizza margarita es uno de los productos de la categoría pizzas del restaurante. Se prepara con masa artesanal, salsa de tomate, queso mozzarella y albahaca. Entre sus ingredientes principales destaca masa artesanal. Su tiempo de preparación aproximado es de 20 minutos. El precio de referencia es de 28.000 pesos colombianos. Se sirve caliente y cortada en porciones para compartir. Según la receta base, este producto no incluye carne ni pescado. Según la receta base, contiene gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "pizza",
+        "pizzas",
+        "menu"
+      ],
+      "clave": "pizza_margarita:descripcion:es",
+      "slug": "pizza_margarita",
+      "producto": "Pizza margarita",
+      "tipo": "descripcion",
+      "categoria_menu": "pizzas"
+    }
+  },
+  {
+    "titulo": "Pizza margarita: ingredientes",
+    "idioma": "es",
+    "fecha": "2025-03-21T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Pizza margarita. La receta base lleva masa artesanal, salsa de tomate, queso mozzarella y albahaca. Se usa masa artesanal como parte de la preparación de Pizza margarita. Se usa salsa de tomate como parte de la preparación de Pizza margarita. Se usa queso mozzarella como parte de la preparación de Pizza margarita. Se usa albahaca como parte de la preparación de Pizza margarita. Contiene lácteos según la receta base. Para retirar un ingrediente como albahaca se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "pizza",
+        "pizzas",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "pizza_margarita:ingredientes:es",
+      "slug": "pizza_margarita",
+      "producto": "Pizza margarita",
+      "tipo": "ingredientes",
+      "categoria_menu": "pizzas"
+    }
+  },
+  {
+    "titulo": "Pizza margarita: preparación",
+    "idioma": "es",
+    "fecha": "2025-03-26T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Pizza margarita. El tiempo estimado de preparación es de 20 minutos. Los ingredientes principales que se alistan son masa artesanal, salsa de tomate, queso mozzarella y albahaca. La masa se estira a mano y se deja reposar unos minutos. Se extiende la salsa de tomate sobre la masa y se agregan los ingredientes. La pizza se hornea a alta temperatura hasta que el queso se derrite y los bordes se doran. Se corta en porciones antes de llevarla a la mesa. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "pizza",
+        "pizzas",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "pizza_margarita:preparacion:es",
+      "slug": "pizza_margarita",
+      "producto": "Pizza margarita",
+      "tipo": "preparacion",
+      "categoria_menu": "pizzas"
+    }
+  },
+  {
+    "titulo": "Pizza margarita: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2025-03-31T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Pizza margarita. ¿Qué ingredientes tiene Pizza margarita? Respuesta: lleva masa artesanal, salsa de tomate, queso mozzarella y albahaca. ¿Cuánto tarda en prepararse Pizza margarita? Respuesta: tarda aproximadamente 20 minutos. ¿Cuánto cuesta Pizza margarita? Respuesta: el precio de referencia es de 28.000 pesos colombianos. ¿Pizza margarita es apto para vegetarianos? Respuesta: Sí, según la receta base no incluye carne ni pescado. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "pizza",
+        "pizzas",
+        "menu",
+        "faq"
+      ],
+      "clave": "pizza_margarita:faq:es",
+      "slug": "pizza_margarita",
+      "producto": "Pizza margarita",
+      "tipo": "faq",
+      "categoria_menu": "pizzas"
+    }
+  },
+  {
+    "titulo": "Pizza hawaiana: descripción",
+    "idioma": "es",
+    "fecha": "2025-04-05T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Pizza hawaiana es uno de los productos de la categoría pizzas del restaurante. Se prepara con masa artesanal, salsa de tomate, queso mozzarella, jamón y piña. Entre sus ingredientes principales destaca masa artesanal. Su tiempo de preparación aproximado es de 20 minutos. El precio de referencia es de 31.000 pesos colombianos. Se sirve caliente y cortada en porciones para compartir. Según la receta base, este producto incluye ingredientes de origen animal. Según la receta base, contiene gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "pizza",
+        "pizzas",
+        "menu"
+      ],
+      "clave": "pizza_hawaiana:descripcion:es",
+      "slug": "pizza_hawaiana",
+      "producto": "Pizza hawaiana",
+      "tipo": "descripcion",
+      "categoria_menu": "pizzas"
+    }
+  },
+  {
+    "titulo": "Pizza hawaiana: ingredientes",
+    "idioma": "es",
+    "fecha": "2025-04-10T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Pizza hawaiana. La receta base lleva masa artesanal, salsa de tomate, queso mozzarella, jamón y piña. Se usa masa artesanal como parte de la preparación de Pizza hawaiana. Se usa salsa de tomate como parte de la preparación de Pizza hawaiana. Se usa queso mozzarella como parte de la preparación de Pizza hawaiana. Se usa jamón como parte de la preparación de Pizza hawaiana. Se usa piña como parte de la preparación de Pizza hawaiana. Contiene lácteos según la receta base. Para retirar un ingrediente como piña se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "pizza",
+        "pizzas",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "pizza_hawaiana:ingredientes:es",
+      "slug": "pizza_hawaiana",
+      "producto": "Pizza hawaiana",
+      "tipo": "ingredientes",
+      "categoria_menu": "pizzas"
+    }
+  },
+  {
+    "titulo": "Pizza hawaiana: preparación",
+    "idioma": "es",
+    "fecha": "2025-04-15T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Pizza hawaiana. El tiempo estimado de preparación es de 20 minutos. Los ingredientes principales que se alistan son masa artesanal, salsa de tomate, queso mozzarella, jamón y piña. La masa se estira a mano y se deja reposar unos minutos. Se extiende la salsa de tomate sobre la masa y se agregan los ingredientes. La pizza se hornea a alta temperatura hasta que el queso se derrite y los bordes se doran. Se corta en porciones antes de llevarla a la mesa. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "pizza",
+        "pizzas",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "pizza_hawaiana:preparacion:es",
+      "slug": "pizza_hawaiana",
+      "producto": "Pizza hawaiana",
+      "tipo": "preparacion",
+      "categoria_menu": "pizzas"
+    }
+  },
+  {
+    "titulo": "Pizza hawaiana: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2025-04-20T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Pizza hawaiana. ¿Qué ingredientes tiene Pizza hawaiana? Respuesta: lleva masa artesanal, salsa de tomate, queso mozzarella, jamón y piña. ¿Cuánto tarda en prepararse Pizza hawaiana? Respuesta: tarda aproximadamente 20 minutos. ¿Cuánto cuesta Pizza hawaiana? Respuesta: el precio de referencia es de 31.000 pesos colombianos. ¿Pizza hawaiana es apto para vegetarianos? Respuesta: No, la receta base incluye ingredientes de origen animal. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "pizza",
+        "pizzas",
+        "menu",
+        "faq"
+      ],
+      "clave": "pizza_hawaiana:faq:es",
+      "slug": "pizza_hawaiana",
+      "producto": "Pizza hawaiana",
+      "tipo": "faq",
+      "categoria_menu": "pizzas"
+    }
+  },
+  {
+    "titulo": "Pizza pepperoni: descripción",
+    "idioma": "es",
+    "fecha": "2025-04-25T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Pizza pepperoni es uno de los productos de la categoría pizzas del restaurante. Se prepara con masa artesanal, salsa de tomate, queso mozzarella y pepperoni. Entre sus ingredientes principales destaca masa artesanal. Su tiempo de preparación aproximado es de 20 minutos. El precio de referencia es de 32.000 pesos colombianos. Se sirve caliente y cortada en porciones para compartir. Según la receta base, este producto incluye ingredientes de origen animal. Según la receta base, contiene gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "pizza",
+        "pizzas",
+        "menu"
+      ],
+      "clave": "pizza_pepperoni:descripcion:es",
+      "slug": "pizza_pepperoni",
+      "producto": "Pizza pepperoni",
+      "tipo": "descripcion",
+      "categoria_menu": "pizzas"
+    }
+  },
+  {
+    "titulo": "Pizza pepperoni: ingredientes",
+    "idioma": "es",
+    "fecha": "2025-04-30T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Pizza pepperoni. La receta base lleva masa artesanal, salsa de tomate, queso mozzarella y pepperoni. Se usa masa artesanal como parte de la preparación de Pizza pepperoni. Se usa salsa de tomate como parte de la preparación de Pizza pepperoni. Se usa queso mozzarella como parte de la preparación de Pizza pepperoni. Se usa pepperoni como parte de la preparación de Pizza pepperoni. Contiene lácteos según la receta base. Para retirar un ingrediente como pepperoni se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "pizza",
+        "pizzas",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "pizza_pepperoni:ingredientes:es",
+      "slug": "pizza_pepperoni",
+      "producto": "Pizza pepperoni",
+      "tipo": "ingredientes",
+      "categoria_menu": "pizzas"
+    }
+  },
+  {
+    "titulo": "Pizza pepperoni: preparación",
+    "idioma": "es",
+    "fecha": "2025-05-05T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Pizza pepperoni. El tiempo estimado de preparación es de 20 minutos. Los ingredientes principales que se alistan son masa artesanal, salsa de tomate, queso mozzarella y pepperoni. La masa se estira a mano y se deja reposar unos minutos. Se extiende la salsa de tomate sobre la masa y se agregan los ingredientes. La pizza se hornea a alta temperatura hasta que el queso se derrite y los bordes se doran. Se corta en porciones antes de llevarla a la mesa. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "pizza",
+        "pizzas",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "pizza_pepperoni:preparacion:es",
+      "slug": "pizza_pepperoni",
+      "producto": "Pizza pepperoni",
+      "tipo": "preparacion",
+      "categoria_menu": "pizzas"
+    }
+  },
+  {
+    "titulo": "Pizza pepperoni: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2025-05-10T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Pizza pepperoni. ¿Qué ingredientes tiene Pizza pepperoni? Respuesta: lleva masa artesanal, salsa de tomate, queso mozzarella y pepperoni. ¿Cuánto tarda en prepararse Pizza pepperoni? Respuesta: tarda aproximadamente 20 minutos. ¿Cuánto cuesta Pizza pepperoni? Respuesta: el precio de referencia es de 32.000 pesos colombianos. ¿Pizza pepperoni es apto para vegetarianos? Respuesta: No, la receta base incluye ingredientes de origen animal. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "pizza",
+        "pizzas",
+        "menu",
+        "faq"
+      ],
+      "clave": "pizza_pepperoni:faq:es",
+      "slug": "pizza_pepperoni",
+      "producto": "Pizza pepperoni",
+      "tipo": "faq",
+      "categoria_menu": "pizzas"
+    }
+  },
+  {
+    "titulo": "Pasta carbonara: descripción",
+    "idioma": "es",
+    "fecha": "2025-05-15T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Pasta carbonara es uno de los productos de la categoría pastas del restaurante. Se prepara con espaguetis, tocineta, huevo, queso parmesano y pimienta negra. Entre sus ingredientes principales destaca espaguetis. Su tiempo de preparación aproximado es de 18 minutos. El precio de referencia es de 29.000 pesos colombianos. Se sirve caliente en plato hondo con queso rallado al lado. Según la receta base, este producto incluye ingredientes de origen animal. Según la receta base, contiene gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "pasta",
+        "pastas",
+        "menu"
+      ],
+      "clave": "pasta_carbonara:descripcion:es",
+      "slug": "pasta_carbonara",
+      "producto": "Pasta carbonara",
+      "tipo": "descripcion",
+      "categoria_menu": "pastas"
+    }
+  },
+  {
+    "titulo": "Pasta carbonara: ingredientes",
+    "idioma": "es",
+    "fecha": "2025-05-20T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Pasta carbonara. La receta base lleva espaguetis, tocineta, huevo, queso parmesano y pimienta negra. Se usa espaguetis como parte de la preparación de Pasta carbonara. Se usa tocineta como parte de la preparación de Pasta carbonara. Se usa huevo como parte de la preparación de Pasta carbonara. Se usa queso parmesano como parte de la preparación de Pasta carbonara. Se usa pimienta negra como parte de la preparación de Pasta carbonara. Contiene lácteos según la receta base. Para retirar un ingrediente como pimienta negra se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "pasta",
+        "pastas",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "pasta_carbonara:ingredientes:es",
+      "slug": "pasta_carbonara",
+      "producto": "Pasta carbonara",
+      "tipo": "ingredientes",
+      "categoria_menu": "pastas"
+    }
+  },
+  {
+    "titulo": "Pasta carbonara: preparación",
+    "idioma": "es",
+    "fecha": "2025-05-25T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Pasta carbonara. El tiempo estimado de preparación es de 18 minutos. Los ingredientes principales que se alistan son espaguetis, tocineta, huevo, queso parmesano y pimienta negra. La pasta se cocina en agua con sal hasta que quede al dente. La salsa se prepara por separado en una sartén a fuego medio. La pasta se mezcla con la salsa para que absorba el sabor. El plato se termina con queso y se sirve enseguida. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "pasta",
+        "pastas",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "pasta_carbonara:preparacion:es",
+      "slug": "pasta_carbonara",
+      "producto": "Pasta carbonara",
+      "tipo": "preparacion",
+      "categoria_menu": "pastas"
+    }
+  },
+  {
+    "titulo": "Pasta carbonara: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2025-05-30T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Pasta carbonara. ¿Qué ingredientes tiene Pasta carbonara? Respuesta: lleva espaguetis, tocineta, huevo, queso parmesano y pimienta negra. ¿Cuánto tarda en prepararse Pasta carbonara? Respuesta: tarda aproximadamente 18 minutos. ¿Cuánto cuesta Pasta carbonara? Respuesta: el precio de referencia es de 29.000 pesos colombianos. ¿Pasta carbonara es apto para vegetarianos? Respuesta: No, la receta base incluye ingredientes de origen animal. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "pasta",
+        "pastas",
+        "menu",
+        "faq"
+      ],
+      "clave": "pasta_carbonara:faq:es",
+      "slug": "pasta_carbonara",
+      "producto": "Pasta carbonara",
+      "tipo": "faq",
+      "categoria_menu": "pastas"
+    }
+  },
+  {
+    "titulo": "Pasta boloñesa: descripción",
+    "idioma": "es",
+    "fecha": "2025-06-04T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Pasta boloñesa es uno de los productos de la categoría pastas del restaurante. Se prepara con espaguetis, carne molida, salsa de tomate, cebolla y zanahoria. Entre sus ingredientes principales destaca espaguetis. Su tiempo de preparación aproximado es de 18 minutos. El precio de referencia es de 28.000 pesos colombianos. Se sirve caliente en plato hondo con queso rallado al lado. Según la receta base, este producto incluye ingredientes de origen animal. Según la receta base, contiene gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "pasta",
+        "pastas",
+        "menu"
+      ],
+      "clave": "pasta_bolonesa:descripcion:es",
+      "slug": "pasta_bolonesa",
+      "producto": "Pasta boloñesa",
+      "tipo": "descripcion",
+      "categoria_menu": "pastas"
+    }
+  },
+  {
+    "titulo": "Pasta boloñesa: ingredientes",
+    "idioma": "es",
+    "fecha": "2025-06-09T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Pasta boloñesa. La receta base lleva espaguetis, carne molida, salsa de tomate, cebolla y zanahoria. Se usa espaguetis como parte de la preparación de Pasta boloñesa. Se usa carne molida como parte de la preparación de Pasta boloñesa. Se usa salsa de tomate como parte de la preparación de Pasta boloñesa. Se usa cebolla como parte de la preparación de Pasta boloñesa. Se usa zanahoria como parte de la preparación de Pasta boloñesa. No lleva lácteos según la receta base. Para retirar un ingrediente como zanahoria se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "pasta",
+        "pastas",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "pasta_bolonesa:ingredientes:es",
+      "slug": "pasta_bolonesa",
+      "producto": "Pasta boloñesa",
+      "tipo": "ingredientes",
+      "categoria_menu": "pastas"
+    }
+  },
+  {
+    "titulo": "Pasta boloñesa: preparación",
+    "idioma": "es",
+    "fecha": "2025-06-14T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Pasta boloñesa. El tiempo estimado de preparación es de 18 minutos. Los ingredientes principales que se alistan son espaguetis, carne molida, salsa de tomate, cebolla y zanahoria. La pasta se cocina en agua con sal hasta que quede al dente. La salsa se prepara por separado en una sartén a fuego medio. La pasta se mezcla con la salsa para que absorba el sabor. El plato se termina con queso y se sirve enseguida. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "pasta",
+        "pastas",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "pasta_bolonesa:preparacion:es",
+      "slug": "pasta_bolonesa",
+      "producto": "Pasta boloñesa",
+      "tipo": "preparacion",
+      "categoria_menu": "pastas"
+    }
+  },
+  {
+    "titulo": "Pasta boloñesa: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2025-06-19T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Pasta boloñesa. ¿Qué ingredientes tiene Pasta boloñesa? Respuesta: lleva espaguetis, carne molida, salsa de tomate, cebolla y zanahoria. ¿Cuánto tarda en prepararse Pasta boloñesa? Respuesta: tarda aproximadamente 18 minutos. ¿Cuánto cuesta Pasta boloñesa? Respuesta: el precio de referencia es de 28.000 pesos colombianos. ¿Pasta boloñesa es apto para vegetarianos? Respuesta: No, la receta base incluye ingredientes de origen animal. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "pasta",
+        "pastas",
+        "menu",
+        "faq"
+      ],
+      "clave": "pasta_bolonesa:faq:es",
+      "slug": "pasta_bolonesa",
+      "producto": "Pasta boloñesa",
+      "tipo": "faq",
+      "categoria_menu": "pastas"
+    }
+  },
+  {
+    "titulo": "Lasaña de carne: descripción",
+    "idioma": "es",
+    "fecha": "2025-06-24T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Lasaña de carne es uno de los productos de la categoría pastas del restaurante. Se prepara con láminas de pasta, carne molida, salsa bechamel, salsa de tomate y queso mozzarella. Entre sus ingredientes principales destaca láminas de pasta. Su tiempo de preparación aproximado es de 25 minutos. El precio de referencia es de 33.000 pesos colombianos. Se sirve caliente en plato hondo con queso rallado al lado. Según la receta base, este producto incluye ingredientes de origen animal. Según la receta base, contiene gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "lasana",
+        "pastas",
+        "menu"
+      ],
+      "clave": "lasana_carne:descripcion:es",
+      "slug": "lasana_carne",
+      "producto": "Lasaña de carne",
+      "tipo": "descripcion",
+      "categoria_menu": "pastas"
+    }
+  },
+  {
+    "titulo": "Lasaña de carne: ingredientes",
+    "idioma": "es",
+    "fecha": "2025-06-29T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Lasaña de carne. La receta base lleva láminas de pasta, carne molida, salsa bechamel, salsa de tomate y queso mozzarella. Se usa láminas de pasta como parte de la preparación de Lasaña de carne. Se usa carne molida como parte de la preparación de Lasaña de carne. Se usa salsa bechamel como parte de la preparación de Lasaña de carne. Se usa salsa de tomate como parte de la preparación de Lasaña de carne. Se usa queso mozzarella como parte de la preparación de Lasaña de carne. Contiene lácteos según la receta base. Para retirar un ingrediente como queso mozzarella se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "lasana",
+        "pastas",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "lasana_carne:ingredientes:es",
+      "slug": "lasana_carne",
+      "producto": "Lasaña de carne",
+      "tipo": "ingredientes",
+      "categoria_menu": "pastas"
+    }
+  },
+  {
+    "titulo": "Lasaña de carne: preparación",
+    "idioma": "es",
+    "fecha": "2025-07-04T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Lasaña de carne. El tiempo estimado de preparación es de 25 minutos. Los ingredientes principales que se alistan son láminas de pasta, carne molida, salsa bechamel, salsa de tomate y queso mozzarella. La pasta se cocina en agua con sal hasta que quede al dente. La salsa se prepara por separado en una sartén a fuego medio. La pasta se mezcla con la salsa para que absorba el sabor. El plato se termina con queso y se sirve enseguida. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "lasana",
+        "pastas",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "lasana_carne:preparacion:es",
+      "slug": "lasana_carne",
+      "producto": "Lasaña de carne",
+      "tipo": "preparacion",
+      "categoria_menu": "pastas"
+    }
+  },
+  {
+    "titulo": "Lasaña de carne: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2025-07-09T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Lasaña de carne. ¿Qué ingredientes tiene Lasaña de carne? Respuesta: lleva láminas de pasta, carne molida, salsa bechamel, salsa de tomate y queso mozzarella. ¿Cuánto tarda en prepararse Lasaña de carne? Respuesta: tarda aproximadamente 25 minutos. ¿Cuánto cuesta Lasaña de carne? Respuesta: el precio de referencia es de 33.000 pesos colombianos. ¿Lasaña de carne es apto para vegetarianos? Respuesta: No, la receta base incluye ingredientes de origen animal. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "lasana",
+        "pastas",
+        "menu",
+        "faq"
+      ],
+      "clave": "lasana_carne:faq:es",
+      "slug": "lasana_carne",
+      "producto": "Lasaña de carne",
+      "tipo": "faq",
+      "categoria_menu": "pastas"
+    }
+  },
+  {
+    "titulo": "Ensalada César: descripción",
+    "idioma": "es",
+    "fecha": "2025-07-14T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ensalada César es uno de los productos de la categoría ensaladas del restaurante. Se prepara con lechuga romana, pollo a la plancha, crutones, queso parmesano y aderezo césar. Entre sus ingredientes principales destaca lechuga romana. Su tiempo de preparación aproximado es de 10 minutos. El precio de referencia es de 22.000 pesos colombianos. Se sirve fría y recién preparada. Según la receta base, este producto incluye ingredientes de origen animal. Según la receta base, contiene gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "ensalada",
+        "ensaladas",
+        "menu"
+      ],
+      "clave": "ensalada_cesar:descripcion:es",
+      "slug": "ensalada_cesar",
+      "producto": "Ensalada César",
+      "tipo": "descripcion",
+      "categoria_menu": "ensaladas"
+    }
+  },
+  {
+    "titulo": "Ensalada César: ingredientes",
+    "idioma": "es",
+    "fecha": "2025-07-19T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Ensalada César. La receta base lleva lechuga romana, pollo a la plancha, crutones, queso parmesano y aderezo césar. Se usa lechuga romana como parte de la preparación de Ensalada César. Se usa pollo a la plancha como parte de la preparación de Ensalada César. Se usa crutones como parte de la preparación de Ensalada César. Se usa queso parmesano como parte de la preparación de Ensalada César. Se usa aderezo césar como parte de la preparación de Ensalada César. Contiene lácteos según la receta base. Para retirar un ingrediente como aderezo césar se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "ensalada",
+        "ensaladas",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "ensalada_cesar:ingredientes:es",
+      "slug": "ensalada_cesar",
+      "producto": "Ensalada César",
+      "tipo": "ingredientes",
+      "categoria_menu": "ensaladas"
+    }
+  },
+  {
+    "titulo": "Ensalada César: preparación",
+    "idioma": "es",
+    "fecha": "2025-07-24T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Ensalada César. El tiempo estimado de preparación es de 10 minutos. Los ingredientes principales que se alistan son lechuga romana, pollo a la plancha, crutones, queso parmesano y aderezo césar. Las verduras se lavan y se desinfectan antes de cortarlas. Los ingredientes se cortan en trozos pequeños y se mezclan en un recipiente grande. El aderezo se agrega al final para que las hojas no se marchiten. Se sirve en un plato frío de inmediato. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "ensalada",
+        "ensaladas",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "ensalada_cesar:preparacion:es",
+      "slug": "ensalada_cesar",
+      "producto": "Ensalada César",
+      "tipo": "preparacion",
+      "categoria_menu": "ensaladas"
+    }
+  },
+  {
+    "titulo": "Ensalada César: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2025-07-29T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Ensalada César. ¿Qué ingredientes tiene Ensalada César? Respuesta: lleva lechuga romana, pollo a la plancha, crutones, queso parmesano y aderezo césar. ¿Cuánto tarda en prepararse Ensalada César? Respuesta: tarda aproximadamente 10 minutos. ¿Cuánto cuesta Ensalada César? Respuesta: el precio de referencia es de 22.000 pesos colombianos. ¿Ensalada César es apto para vegetarianos? Respuesta: No, la receta base incluye ingredientes de origen animal. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "ensalada",
+        "ensaladas",
+        "menu",
+        "faq"
+      ],
+      "clave": "ensalada_cesar:faq:es",
+      "slug": "ensalada_cesar",
+      "producto": "Ensalada César",
+      "tipo": "faq",
+      "categoria_menu": "ensaladas"
+    }
+  },
+  {
+    "titulo": "Ensalada mediterránea: descripción",
+    "idioma": "es",
+    "fecha": "2025-08-03T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ensalada mediterránea es uno de los productos de la categoría ensaladas del restaurante. Se prepara con lechuga, tomate cherry, pepino, aceitunas y queso feta. Entre sus ingredientes principales destaca lechuga. Su tiempo de preparación aproximado es de 8 minutos. El precio de referencia es de 21.000 pesos colombianos. Se sirve fría y recién preparada. Según la receta base, este producto no incluye carne ni pescado. Según la receta base, no lleva ingredientes con gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "ensalada",
+        "ensaladas",
+        "menu"
+      ],
+      "clave": "ensalada_mediterranea:descripcion:es",
+      "slug": "ensalada_mediterranea",
+      "producto": "Ensalada mediterránea",
+      "tipo": "descripcion",
+      "categoria_menu": "ensaladas"
+    }
+  },
+  {
+    "titulo": "Ensalada mediterránea: ingredientes",
+    "idioma": "es",
+    "fecha": "2025-08-08T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Ensalada mediterránea. La receta base lleva lechuga, tomate cherry, pepino, aceitunas y queso feta. Se usa lechuga como parte de la preparación de Ensalada mediterránea. Se usa tomate cherry como parte de la preparación de Ensalada mediterránea. Se usa pepino como parte de la preparación de Ensalada mediterránea. Se usa aceitunas como parte de la preparación de Ensalada mediterránea. Se usa queso feta como parte de la preparación de Ensalada mediterránea. Contiene lácteos según la receta base. Para retirar un ingrediente como queso feta se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "ensalada",
+        "ensaladas",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "ensalada_mediterranea:ingredientes:es",
+      "slug": "ensalada_mediterranea",
+      "producto": "Ensalada mediterránea",
+      "tipo": "ingredientes",
+      "categoria_menu": "ensaladas"
+    }
+  },
+  {
+    "titulo": "Ensalada mediterránea: preparación",
+    "idioma": "es",
+    "fecha": "2025-08-13T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Ensalada mediterránea. El tiempo estimado de preparación es de 8 minutos. Los ingredientes principales que se alistan son lechuga, tomate cherry, pepino, aceitunas y queso feta. Las verduras se lavan y se desinfectan antes de cortarlas. Los ingredientes se cortan en trozos pequeños y se mezclan en un recipiente grande. El aderezo se agrega al final para que las hojas no se marchiten. Se sirve en un plato frío de inmediato. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "ensalada",
+        "ensaladas",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "ensalada_mediterranea:preparacion:es",
+      "slug": "ensalada_mediterranea",
+      "producto": "Ensalada mediterránea",
+      "tipo": "preparacion",
+      "categoria_menu": "ensaladas"
+    }
+  },
+  {
+    "titulo": "Ensalada mediterránea: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2025-08-18T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Ensalada mediterránea. ¿Qué ingredientes tiene Ensalada mediterránea? Respuesta: lleva lechuga, tomate cherry, pepino, aceitunas y queso feta. ¿Cuánto tarda en prepararse Ensalada mediterránea? Respuesta: tarda aproximadamente 8 minutos. ¿Cuánto cuesta Ensalada mediterránea? Respuesta: el precio de referencia es de 21.000 pesos colombianos. ¿Ensalada mediterránea es apto para vegetarianos? Respuesta: Sí, según la receta base no incluye carne ni pescado. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "ensalada",
+        "ensaladas",
+        "menu",
+        "faq"
+      ],
+      "clave": "ensalada_mediterranea:faq:es",
+      "slug": "ensalada_mediterranea",
+      "producto": "Ensalada mediterránea",
+      "tipo": "faq",
+      "categoria_menu": "ensaladas"
+    }
+  },
+  {
+    "titulo": "Bandeja paisa: descripción",
+    "idioma": "es",
+    "fecha": "2025-08-23T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Bandeja paisa es uno de los productos de la categoría platos fuertes del restaurante. Se prepara con fríjoles, arroz, carne molida, chicharrón, huevo frito, plátano maduro, aguacate y arepa. Entre sus ingredientes principales destaca fríjoles. Su tiempo de preparación aproximado es de 25 minutos. El precio de referencia es de 38.000 pesos colombianos. Se sirve caliente como plato principal. Según la receta base, este producto incluye ingredientes de origen animal. Según la receta base, no lleva ingredientes con gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "bandeja",
+        "platos fuertes",
+        "menu"
+      ],
+      "clave": "bandeja_paisa:descripcion:es",
+      "slug": "bandeja_paisa",
+      "producto": "Bandeja paisa",
+      "tipo": "descripcion",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Bandeja paisa: ingredientes",
+    "idioma": "es",
+    "fecha": "2025-08-28T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Bandeja paisa. La receta base lleva fríjoles, arroz, carne molida, chicharrón, huevo frito, plátano maduro, aguacate y arepa. Se usa fríjoles como parte de la preparación de Bandeja paisa. Se usa arroz como parte de la preparación de Bandeja paisa. Se usa carne molida como parte de la preparación de Bandeja paisa. Se usa chicharrón como parte de la preparación de Bandeja paisa. Se usa huevo frito como parte de la preparación de Bandeja paisa. Se usa plátano maduro como parte de la preparación de Bandeja paisa. Se usa aguacate como parte de la preparación de Bandeja paisa. Se usa arepa como parte de la preparación de Bandeja paisa. No lleva lácteos según la receta base. Para retirar un ingrediente como arepa se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "bandeja",
+        "platos fuertes",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "bandeja_paisa:ingredientes:es",
+      "slug": "bandeja_paisa",
+      "producto": "Bandeja paisa",
+      "tipo": "ingredientes",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Bandeja paisa: preparación",
+    "idioma": "es",
+    "fecha": "2025-09-02T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Bandeja paisa. El tiempo estimado de preparación es de 25 minutos. Los ingredientes principales que se alistan son fríjoles, arroz, carne molida, chicharrón, huevo frito, plátano maduro, aguacate y arepa. Cada componente del plato se cocina por separado para controlar su punto. Las proteínas se sazonan y se cocinan hasta alcanzar el punto indicado. Los acompañamientos se calientan y se preparan al mismo tiempo. El plato se arma en la cocina y se revisa antes de salir. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "bandeja",
+        "platos fuertes",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "bandeja_paisa:preparacion:es",
+      "slug": "bandeja_paisa",
+      "producto": "Bandeja paisa",
+      "tipo": "preparacion",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Bandeja paisa: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2025-09-07T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Bandeja paisa. ¿Qué ingredientes tiene Bandeja paisa? Respuesta: lleva fríjoles, arroz, carne molida, chicharrón, huevo frito, plátano maduro, aguacate y arepa. ¿Cuánto tarda en prepararse Bandeja paisa? Respuesta: tarda aproximadamente 25 minutos. ¿Cuánto cuesta Bandeja paisa? Respuesta: el precio de referencia es de 38.000 pesos colombianos. ¿Bandeja paisa es apto para vegetarianos? Respuesta: No, la receta base incluye ingredientes de origen animal. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "bandeja",
+        "platos fuertes",
+        "menu",
+        "faq"
+      ],
+      "clave": "bandeja_paisa:faq:es",
+      "slug": "bandeja_paisa",
+      "producto": "Bandeja paisa",
+      "tipo": "faq",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Sancocho de gallina: descripción",
+    "idioma": "es",
+    "fecha": "2025-09-12T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Sancocho de gallina es uno de los productos de la categoría sopas del restaurante. Se prepara con gallina, yuca, plátano verde, papa, mazorca y cilantro. Entre sus ingredientes principales destaca gallina. Su tiempo de preparación aproximado es de 40 minutos. El precio de referencia es de 30.000 pesos colombianos. Se sirve muy caliente en plato hondo. Según la receta base, este producto incluye ingredientes de origen animal. Según la receta base, no lleva ingredientes con gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "sancocho",
+        "sopas",
+        "menu"
+      ],
+      "clave": "sancocho_gallina:descripcion:es",
+      "slug": "sancocho_gallina",
+      "producto": "Sancocho de gallina",
+      "tipo": "descripcion",
+      "categoria_menu": "sopas"
+    }
+  },
+  {
+    "titulo": "Sancocho de gallina: ingredientes",
+    "idioma": "es",
+    "fecha": "2025-09-17T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Sancocho de gallina. La receta base lleva gallina, yuca, plátano verde, papa, mazorca y cilantro. Se usa gallina como parte de la preparación de Sancocho de gallina. Se usa yuca como parte de la preparación de Sancocho de gallina. Se usa plátano verde como parte de la preparación de Sancocho de gallina. Se usa papa como parte de la preparación de Sancocho de gallina. Se usa mazorca como parte de la preparación de Sancocho de gallina. Se usa cilantro como parte de la preparación de Sancocho de gallina. No lleva lácteos según la receta base. Para retirar un ingrediente como cilantro se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "sancocho",
+        "sopas",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "sancocho_gallina:ingredientes:es",
+      "slug": "sancocho_gallina",
+      "producto": "Sancocho de gallina",
+      "tipo": "ingredientes",
+      "categoria_menu": "sopas"
+    }
+  },
+  {
+    "titulo": "Sancocho de gallina: preparación",
+    "idioma": "es",
+    "fecha": "2025-09-22T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Sancocho de gallina. El tiempo estimado de preparación es de 40 minutos. Los ingredientes principales que se alistan son gallina, yuca, plátano verde, papa, mazorca y cilantro. Se hierve el caldo a fuego lento con la proteína principal. Se agregan los tubérculos y vegetales según su tiempo de cocción. La sopa se sazona y se deja hervir despacio hasta que espese. Se sirve caliente con el acompañamiento tradicional. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "sancocho",
+        "sopas",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "sancocho_gallina:preparacion:es",
+      "slug": "sancocho_gallina",
+      "producto": "Sancocho de gallina",
+      "tipo": "preparacion",
+      "categoria_menu": "sopas"
+    }
+  },
+  {
+    "titulo": "Sancocho de gallina: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2025-09-27T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Sancocho de gallina. ¿Qué ingredientes tiene Sancocho de gallina? Respuesta: lleva gallina, yuca, plátano verde, papa, mazorca y cilantro. ¿Cuánto tarda en prepararse Sancocho de gallina? Respuesta: tarda aproximadamente 40 minutos. ¿Cuánto cuesta Sancocho de gallina? Respuesta: el precio de referencia es de 30.000 pesos colombianos. ¿Sancocho de gallina es apto para vegetarianos? Respuesta: No, la receta base incluye ingredientes de origen animal. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "sancocho",
+        "sopas",
+        "menu",
+        "faq"
+      ],
+      "clave": "sancocho_gallina:faq:es",
+      "slug": "sancocho_gallina",
+      "producto": "Sancocho de gallina",
+      "tipo": "faq",
+      "categoria_menu": "sopas"
+    }
+  },
+  {
+    "titulo": "Ajiaco santafereño: descripción",
+    "idioma": "es",
+    "fecha": "2025-10-02T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ajiaco santafereño es uno de los productos de la categoría sopas del restaurante. Se prepara con pollo, papa criolla, papa pastusa, mazorca, guascas y alcaparras. Entre sus ingredientes principales destaca pollo. Su tiempo de preparación aproximado es de 35 minutos. El precio de referencia es de 32.000 pesos colombianos. Se sirve muy caliente en plato hondo. Según la receta base, este producto incluye ingredientes de origen animal. Según la receta base, no lleva ingredientes con gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "ajiaco",
+        "sopas",
+        "menu"
+      ],
+      "clave": "ajiaco_santafereno:descripcion:es",
+      "slug": "ajiaco_santafereno",
+      "producto": "Ajiaco santafereño",
+      "tipo": "descripcion",
+      "categoria_menu": "sopas"
+    }
+  },
+  {
+    "titulo": "Ajiaco santafereño: ingredientes",
+    "idioma": "es",
+    "fecha": "2025-10-07T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Ajiaco santafereño. La receta base lleva pollo, papa criolla, papa pastusa, mazorca, guascas y alcaparras. Se usa pollo como parte de la preparación de Ajiaco santafereño. Se usa papa criolla como parte de la preparación de Ajiaco santafereño. Se usa papa pastusa como parte de la preparación de Ajiaco santafereño. Se usa mazorca como parte de la preparación de Ajiaco santafereño. Se usa guascas como parte de la preparación de Ajiaco santafereño. Se usa alcaparras como parte de la preparación de Ajiaco santafereño. No lleva lácteos según la receta base. Para retirar un ingrediente como alcaparras se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "ajiaco",
+        "sopas",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "ajiaco_santafereno:ingredientes:es",
+      "slug": "ajiaco_santafereno",
+      "producto": "Ajiaco santafereño",
+      "tipo": "ingredientes",
+      "categoria_menu": "sopas"
+    }
+  },
+  {
+    "titulo": "Ajiaco santafereño: preparación",
+    "idioma": "es",
+    "fecha": "2025-10-12T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Ajiaco santafereño. El tiempo estimado de preparación es de 35 minutos. Los ingredientes principales que se alistan son pollo, papa criolla, papa pastusa, mazorca, guascas y alcaparras. Se hierve el caldo a fuego lento con la proteína principal. Se agregan los tubérculos y vegetales según su tiempo de cocción. La sopa se sazona y se deja hervir despacio hasta que espese. Se sirve caliente con el acompañamiento tradicional. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "ajiaco",
+        "sopas",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "ajiaco_santafereno:preparacion:es",
+      "slug": "ajiaco_santafereno",
+      "producto": "Ajiaco santafereño",
+      "tipo": "preparacion",
+      "categoria_menu": "sopas"
+    }
+  },
+  {
+    "titulo": "Ajiaco santafereño: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2025-10-17T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Ajiaco santafereño. ¿Qué ingredientes tiene Ajiaco santafereño? Respuesta: lleva pollo, papa criolla, papa pastusa, mazorca, guascas y alcaparras. ¿Cuánto tarda en prepararse Ajiaco santafereño? Respuesta: tarda aproximadamente 35 minutos. ¿Cuánto cuesta Ajiaco santafereño? Respuesta: el precio de referencia es de 32.000 pesos colombianos. ¿Ajiaco santafereño es apto para vegetarianos? Respuesta: No, la receta base incluye ingredientes de origen animal. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "ajiaco",
+        "sopas",
+        "menu",
+        "faq"
+      ],
+      "clave": "ajiaco_santafereno:faq:es",
+      "slug": "ajiaco_santafereno",
+      "producto": "Ajiaco santafereño",
+      "tipo": "faq",
+      "categoria_menu": "sopas"
+    }
+  },
+  {
+    "titulo": "Empanadas de carne: descripción",
+    "idioma": "es",
+    "fecha": "2025-10-22T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Empanadas de carne es uno de los productos de la categoría entradas del restaurante. Se prepara con masa de maíz, carne de res, papa, cebolla y ají. Entre sus ingredientes principales destaca masa de maíz. Su tiempo de preparación aproximado es de 12 minutos. El precio de referencia es de 9.000 pesos colombianos. Se sirve caliente como entrada o para compartir. Según la receta base, este producto incluye ingredientes de origen animal. Según la receta base, no lleva ingredientes con gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "empanadas",
+        "entradas",
+        "menu"
+      ],
+      "clave": "empanadas_carne:descripcion:es",
+      "slug": "empanadas_carne",
+      "producto": "Empanadas de carne",
+      "tipo": "descripcion",
+      "categoria_menu": "entradas"
+    }
+  },
+  {
+    "titulo": "Empanadas de carne: ingredientes",
+    "idioma": "es",
+    "fecha": "2025-10-27T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Empanadas de carne. La receta base lleva masa de maíz, carne de res, papa, cebolla y ají. Se usa masa de maíz como parte de la preparación de Empanadas de carne. Se usa carne de res como parte de la preparación de Empanadas de carne. Se usa papa como parte de la preparación de Empanadas de carne. Se usa cebolla como parte de la preparación de Empanadas de carne. Se usa ají como parte de la preparación de Empanadas de carne. No lleva lácteos según la receta base. Para retirar un ingrediente como ají se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "empanadas",
+        "entradas",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "empanadas_carne:ingredientes:es",
+      "slug": "empanadas_carne",
+      "producto": "Empanadas de carne",
+      "tipo": "ingredientes",
+      "categoria_menu": "entradas"
+    }
+  },
+  {
+    "titulo": "Empanadas de carne: preparación",
+    "idioma": "es",
+    "fecha": "2025-11-01T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Empanadas de carne. El tiempo estimado de preparación es de 12 minutos. Los ingredientes principales que se alistan son masa de maíz, carne de res, papa, cebolla y ají. La masa o la base se prepara con anticipación. El relleno se cocina y se deja enfriar antes de usarlo. Se fríe o se cocina en plancha hasta que quede dorado. Se escurre el exceso de grasa y se sirve de inmediato. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "empanadas",
+        "entradas",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "empanadas_carne:preparacion:es",
+      "slug": "empanadas_carne",
+      "producto": "Empanadas de carne",
+      "tipo": "preparacion",
+      "categoria_menu": "entradas"
+    }
+  },
+  {
+    "titulo": "Empanadas de carne: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2025-11-06T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Empanadas de carne. ¿Qué ingredientes tiene Empanadas de carne? Respuesta: lleva masa de maíz, carne de res, papa, cebolla y ají. ¿Cuánto tarda en prepararse Empanadas de carne? Respuesta: tarda aproximadamente 12 minutos. ¿Cuánto cuesta Empanadas de carne? Respuesta: el precio de referencia es de 9.000 pesos colombianos. ¿Empanadas de carne es apto para vegetarianos? Respuesta: No, la receta base incluye ingredientes de origen animal. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "empanadas",
+        "entradas",
+        "menu",
+        "faq"
+      ],
+      "clave": "empanadas_carne:faq:es",
+      "slug": "empanadas_carne",
+      "producto": "Empanadas de carne",
+      "tipo": "faq",
+      "categoria_menu": "entradas"
+    }
+  },
+  {
+    "titulo": "Arepa con queso: descripción",
+    "idioma": "es",
+    "fecha": "2025-11-11T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Arepa con queso es uno de los productos de la categoría entradas del restaurante. Se prepara con masa de maíz, queso campesino y mantequilla. Entre sus ingredientes principales destaca masa de maíz. Su tiempo de preparación aproximado es de 8 minutos. El precio de referencia es de 8.000 pesos colombianos. Se sirve caliente como entrada o para compartir. Según la receta base, este producto no incluye carne ni pescado. Según la receta base, no lleva ingredientes con gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "arepa",
+        "entradas",
+        "menu"
+      ],
+      "clave": "arepa_queso:descripcion:es",
+      "slug": "arepa_queso",
+      "producto": "Arepa con queso",
+      "tipo": "descripcion",
+      "categoria_menu": "entradas"
+    }
+  },
+  {
+    "titulo": "Arepa con queso: ingredientes",
+    "idioma": "es",
+    "fecha": "2025-11-16T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Arepa con queso. La receta base lleva masa de maíz, queso campesino y mantequilla. Se usa masa de maíz como parte de la preparación de Arepa con queso. Se usa queso campesino como parte de la preparación de Arepa con queso. Se usa mantequilla como parte de la preparación de Arepa con queso. Contiene lácteos según la receta base. Para retirar un ingrediente como mantequilla se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "arepa",
+        "entradas",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "arepa_queso:ingredientes:es",
+      "slug": "arepa_queso",
+      "producto": "Arepa con queso",
+      "tipo": "ingredientes",
+      "categoria_menu": "entradas"
+    }
+  },
+  {
+    "titulo": "Arepa con queso: preparación",
+    "idioma": "es",
+    "fecha": "2025-11-21T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Arepa con queso. El tiempo estimado de preparación es de 8 minutos. Los ingredientes principales que se alistan son masa de maíz, queso campesino y mantequilla. La masa o la base se prepara con anticipación. El relleno se cocina y se deja enfriar antes de usarlo. Se fríe o se cocina en plancha hasta que quede dorado. Se escurre el exceso de grasa y se sirve de inmediato. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "arepa",
+        "entradas",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "arepa_queso:preparacion:es",
+      "slug": "arepa_queso",
+      "producto": "Arepa con queso",
+      "tipo": "preparacion",
+      "categoria_menu": "entradas"
+    }
+  },
+  {
+    "titulo": "Arepa con queso: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2025-11-26T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Arepa con queso. ¿Qué ingredientes tiene Arepa con queso? Respuesta: lleva masa de maíz, queso campesino y mantequilla. ¿Cuánto tarda en prepararse Arepa con queso? Respuesta: tarda aproximadamente 8 minutos. ¿Cuánto cuesta Arepa con queso? Respuesta: el precio de referencia es de 8.000 pesos colombianos. ¿Arepa con queso es apto para vegetarianos? Respuesta: Sí, según la receta base no incluye carne ni pescado. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "arepa",
+        "entradas",
+        "menu",
+        "faq"
+      ],
+      "clave": "arepa_queso:faq:es",
+      "slug": "arepa_queso",
+      "producto": "Arepa con queso",
+      "tipo": "faq",
+      "categoria_menu": "entradas"
+    }
+  },
+  {
+    "titulo": "Tacos de pollo: descripción",
+    "idioma": "es",
+    "fecha": "2025-12-01T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Tacos de pollo es uno de los productos de la categoría platos fuertes del restaurante. Se prepara con tortilla de maíz, pollo desmechado, cebolla, cilantro y limón. Entre sus ingredientes principales destaca tortilla de maíz. Su tiempo de preparación aproximado es de 15 minutos. El precio de referencia es de 26.000 pesos colombianos. Se sirve caliente como plato principal. Según la receta base, este producto incluye ingredientes de origen animal. Según la receta base, no lleva ingredientes con gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "tacos",
+        "platos fuertes",
+        "menu"
+      ],
+      "clave": "tacos_pollo:descripcion:es",
+      "slug": "tacos_pollo",
+      "producto": "Tacos de pollo",
+      "tipo": "descripcion",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Tacos de pollo: ingredientes",
+    "idioma": "es",
+    "fecha": "2025-12-06T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Tacos de pollo. La receta base lleva tortilla de maíz, pollo desmechado, cebolla, cilantro y limón. Se usa tortilla de maíz como parte de la preparación de Tacos de pollo. Se usa pollo desmechado como parte de la preparación de Tacos de pollo. Se usa cebolla como parte de la preparación de Tacos de pollo. Se usa cilantro como parte de la preparación de Tacos de pollo. Se usa limón como parte de la preparación de Tacos de pollo. No lleva lácteos según la receta base. Para retirar un ingrediente como limón se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "tacos",
+        "platos fuertes",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "tacos_pollo:ingredientes:es",
+      "slug": "tacos_pollo",
+      "producto": "Tacos de pollo",
+      "tipo": "ingredientes",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Tacos de pollo: preparación",
+    "idioma": "es",
+    "fecha": "2025-12-11T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Tacos de pollo. El tiempo estimado de preparación es de 15 minutos. Los ingredientes principales que se alistan son tortilla de maíz, pollo desmechado, cebolla, cilantro y limón. Cada componente del plato se cocina por separado para controlar su punto. Las proteínas se sazonan y se cocinan hasta alcanzar el punto indicado. Los acompañamientos se calientan y se preparan al mismo tiempo. El plato se arma en la cocina y se revisa antes de salir. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "tacos",
+        "platos fuertes",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "tacos_pollo:preparacion:es",
+      "slug": "tacos_pollo",
+      "producto": "Tacos de pollo",
+      "tipo": "preparacion",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Tacos de pollo: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2025-12-16T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Tacos de pollo. ¿Qué ingredientes tiene Tacos de pollo? Respuesta: lleva tortilla de maíz, pollo desmechado, cebolla, cilantro y limón. ¿Cuánto tarda en prepararse Tacos de pollo? Respuesta: tarda aproximadamente 15 minutos. ¿Cuánto cuesta Tacos de pollo? Respuesta: el precio de referencia es de 26.000 pesos colombianos. ¿Tacos de pollo es apto para vegetarianos? Respuesta: No, la receta base incluye ingredientes de origen animal. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "tacos",
+        "platos fuertes",
+        "menu",
+        "faq"
+      ],
+      "clave": "tacos_pollo:faq:es",
+      "slug": "tacos_pollo",
+      "producto": "Tacos de pollo",
+      "tipo": "faq",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Burrito de res: descripción",
+    "idioma": "es",
+    "fecha": "2025-12-21T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Burrito de res es uno de los productos de la categoría platos fuertes del restaurante. Se prepara con tortilla de harina, carne de res, fríjoles, arroz y queso. Entre sus ingredientes principales destaca tortilla de harina. Su tiempo de preparación aproximado es de 15 minutos. El precio de referencia es de 27.000 pesos colombianos. Se sirve caliente como plato principal. Según la receta base, este producto incluye ingredientes de origen animal. Según la receta base, contiene gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "burrito",
+        "platos fuertes",
+        "menu"
+      ],
+      "clave": "burrito_res:descripcion:es",
+      "slug": "burrito_res",
+      "producto": "Burrito de res",
+      "tipo": "descripcion",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Burrito de res: ingredientes",
+    "idioma": "es",
+    "fecha": "2025-12-26T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Burrito de res. La receta base lleva tortilla de harina, carne de res, fríjoles, arroz y queso. Se usa tortilla de harina como parte de la preparación de Burrito de res. Se usa carne de res como parte de la preparación de Burrito de res. Se usa fríjoles como parte de la preparación de Burrito de res. Se usa arroz como parte de la preparación de Burrito de res. Se usa queso como parte de la preparación de Burrito de res. Contiene lácteos según la receta base. Para retirar un ingrediente como queso se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "burrito",
+        "platos fuertes",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "burrito_res:ingredientes:es",
+      "slug": "burrito_res",
+      "producto": "Burrito de res",
+      "tipo": "ingredientes",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Burrito de res: preparación",
+    "idioma": "es",
+    "fecha": "2025-12-31T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Burrito de res. El tiempo estimado de preparación es de 15 minutos. Los ingredientes principales que se alistan son tortilla de harina, carne de res, fríjoles, arroz y queso. Cada componente del plato se cocina por separado para controlar su punto. Las proteínas se sazonan y se cocinan hasta alcanzar el punto indicado. Los acompañamientos se calientan y se preparan al mismo tiempo. El plato se arma en la cocina y se revisa antes de salir. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "burrito",
+        "platos fuertes",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "burrito_res:preparacion:es",
+      "slug": "burrito_res",
+      "producto": "Burrito de res",
+      "tipo": "preparacion",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Burrito de res: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2026-01-05T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Burrito de res. ¿Qué ingredientes tiene Burrito de res? Respuesta: lleva tortilla de harina, carne de res, fríjoles, arroz y queso. ¿Cuánto tarda en prepararse Burrito de res? Respuesta: tarda aproximadamente 15 minutos. ¿Cuánto cuesta Burrito de res? Respuesta: el precio de referencia es de 27.000 pesos colombianos. ¿Burrito de res es apto para vegetarianos? Respuesta: No, la receta base incluye ingredientes de origen animal. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "burrito",
+        "platos fuertes",
+        "menu",
+        "faq"
+      ],
+      "clave": "burrito_res:faq:es",
+      "slug": "burrito_res",
+      "producto": "Burrito de res",
+      "tipo": "faq",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Salmón a la plancha: descripción",
+    "idioma": "es",
+    "fecha": "2026-01-10T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Salmón a la plancha es uno de los productos de la categoría platos fuertes del restaurante. Se prepara con filete de salmón, limón, mantequilla, vegetales salteados y papa al vapor. Entre sus ingredientes principales destaca filete de salmón. Su tiempo de preparación aproximado es de 20 minutos. El precio de referencia es de 45.000 pesos colombianos. Se sirve caliente como plato principal. Según la receta base, este producto incluye ingredientes de origen animal. Según la receta base, no lleva ingredientes con gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "salmon",
+        "platos fuertes",
+        "menu"
+      ],
+      "clave": "salmon_plancha:descripcion:es",
+      "slug": "salmon_plancha",
+      "producto": "Salmón a la plancha",
+      "tipo": "descripcion",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Salmón a la plancha: ingredientes",
+    "idioma": "es",
+    "fecha": "2026-01-15T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Salmón a la plancha. La receta base lleva filete de salmón, limón, mantequilla, vegetales salteados y papa al vapor. Se usa filete de salmón como parte de la preparación de Salmón a la plancha. Se usa limón como parte de la preparación de Salmón a la plancha. Se usa mantequilla como parte de la preparación de Salmón a la plancha. Se usa vegetales salteados como parte de la preparación de Salmón a la plancha. Se usa papa al vapor como parte de la preparación de Salmón a la plancha. Contiene lácteos según la receta base. Para retirar un ingrediente como papa al vapor se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "salmon",
+        "platos fuertes",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "salmon_plancha:ingredientes:es",
+      "slug": "salmon_plancha",
+      "producto": "Salmón a la plancha",
+      "tipo": "ingredientes",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Salmón a la plancha: preparación",
+    "idioma": "es",
+    "fecha": "2026-01-20T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Salmón a la plancha. El tiempo estimado de preparación es de 20 minutos. Los ingredientes principales que se alistan son filete de salmón, limón, mantequilla, vegetales salteados y papa al vapor. Cada componente del plato se cocina por separado para controlar su punto. Las proteínas se sazonan y se cocinan hasta alcanzar el punto indicado. Los acompañamientos se calientan y se preparan al mismo tiempo. El plato se arma en la cocina y se revisa antes de salir. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "salmon",
+        "platos fuertes",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "salmon_plancha:preparacion:es",
+      "slug": "salmon_plancha",
+      "producto": "Salmón a la plancha",
+      "tipo": "preparacion",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Salmón a la plancha: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2026-01-25T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Salmón a la plancha. ¿Qué ingredientes tiene Salmón a la plancha? Respuesta: lleva filete de salmón, limón, mantequilla, vegetales salteados y papa al vapor. ¿Cuánto tarda en prepararse Salmón a la plancha? Respuesta: tarda aproximadamente 20 minutos. ¿Cuánto cuesta Salmón a la plancha? Respuesta: el precio de referencia es de 45.000 pesos colombianos. ¿Salmón a la plancha es apto para vegetarianos? Respuesta: No, la receta base incluye ingredientes de origen animal. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "salmon",
+        "platos fuertes",
+        "menu",
+        "faq"
+      ],
+      "clave": "salmon_plancha:faq:es",
+      "slug": "salmon_plancha",
+      "producto": "Salmón a la plancha",
+      "tipo": "faq",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Pechuga a la plancha: descripción",
+    "idioma": "es",
+    "fecha": "2026-01-30T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Pechuga a la plancha es uno de los productos de la categoría platos fuertes del restaurante. Se prepara con pechuga de pollo, ajo, limón, arroz y ensalada fresca. Entre sus ingredientes principales destaca pechuga de pollo. Su tiempo de preparación aproximado es de 20 minutos. El precio de referencia es de 29.000 pesos colombianos. Se sirve caliente como plato principal. Según la receta base, este producto incluye ingredientes de origen animal. Según la receta base, no lleva ingredientes con gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "pechuga",
+        "platos fuertes",
+        "menu"
+      ],
+      "clave": "pechuga_plancha:descripcion:es",
+      "slug": "pechuga_plancha",
+      "producto": "Pechuga a la plancha",
+      "tipo": "descripcion",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Pechuga a la plancha: ingredientes",
+    "idioma": "es",
+    "fecha": "2026-02-04T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Pechuga a la plancha. La receta base lleva pechuga de pollo, ajo, limón, arroz y ensalada fresca. Se usa pechuga de pollo como parte de la preparación de Pechuga a la plancha. Se usa ajo como parte de la preparación de Pechuga a la plancha. Se usa limón como parte de la preparación de Pechuga a la plancha. Se usa arroz como parte de la preparación de Pechuga a la plancha. Se usa ensalada fresca como parte de la preparación de Pechuga a la plancha. No lleva lácteos según la receta base. Para retirar un ingrediente como ensalada fresca se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "pechuga",
+        "platos fuertes",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "pechuga_plancha:ingredientes:es",
+      "slug": "pechuga_plancha",
+      "producto": "Pechuga a la plancha",
+      "tipo": "ingredientes",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Pechuga a la plancha: preparación",
+    "idioma": "es",
+    "fecha": "2026-02-09T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Pechuga a la plancha. El tiempo estimado de preparación es de 20 minutos. Los ingredientes principales que se alistan son pechuga de pollo, ajo, limón, arroz y ensalada fresca. Cada componente del plato se cocina por separado para controlar su punto. Las proteínas se sazonan y se cocinan hasta alcanzar el punto indicado. Los acompañamientos se calientan y se preparan al mismo tiempo. El plato se arma en la cocina y se revisa antes de salir. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "pechuga",
+        "platos fuertes",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "pechuga_plancha:preparacion:es",
+      "slug": "pechuga_plancha",
+      "producto": "Pechuga a la plancha",
+      "tipo": "preparacion",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Pechuga a la plancha: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2026-02-14T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Pechuga a la plancha. ¿Qué ingredientes tiene Pechuga a la plancha? Respuesta: lleva pechuga de pollo, ajo, limón, arroz y ensalada fresca. ¿Cuánto tarda en prepararse Pechuga a la plancha? Respuesta: tarda aproximadamente 20 minutos. ¿Cuánto cuesta Pechuga a la plancha? Respuesta: el precio de referencia es de 29.000 pesos colombianos. ¿Pechuga a la plancha es apto para vegetarianos? Respuesta: No, la receta base incluye ingredientes de origen animal. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "pechuga",
+        "platos fuertes",
+        "menu",
+        "faq"
+      ],
+      "clave": "pechuga_plancha:faq:es",
+      "slug": "pechuga_plancha",
+      "producto": "Pechuga a la plancha",
+      "tipo": "faq",
+      "categoria_menu": "platos fuertes"
+    }
+  },
+  {
+    "titulo": "Papas fritas: descripción",
+    "idioma": "es",
+    "fecha": "2026-02-19T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Papas fritas es uno de los productos de la categoría entradas del restaurante. Se prepara con papa, aceite y sal. Entre sus ingredientes principales destaca papa. Su tiempo de preparación aproximado es de 10 minutos. El precio de referencia es de 10.000 pesos colombianos. Se sirve caliente como entrada o para compartir. Según la receta base, este producto no incluye carne ni pescado. Según la receta base, no lleva ingredientes con gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "papas",
+        "entradas",
+        "menu"
+      ],
+      "clave": "papas_fritas:descripcion:es",
+      "slug": "papas_fritas",
+      "producto": "Papas fritas",
+      "tipo": "descripcion",
+      "categoria_menu": "entradas"
+    }
+  },
+  {
+    "titulo": "Papas fritas: ingredientes",
+    "idioma": "es",
+    "fecha": "2026-02-24T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Papas fritas. La receta base lleva papa, aceite y sal. Se usa papa como parte de la preparación de Papas fritas. Se usa aceite como parte de la preparación de Papas fritas. Se usa sal como parte de la preparación de Papas fritas. No lleva lácteos según la receta base. Para retirar un ingrediente como sal se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "papas",
+        "entradas",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "papas_fritas:ingredientes:es",
+      "slug": "papas_fritas",
+      "producto": "Papas fritas",
+      "tipo": "ingredientes",
+      "categoria_menu": "entradas"
+    }
+  },
+  {
+    "titulo": "Papas fritas: preparación",
+    "idioma": "es",
+    "fecha": "2026-03-01T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Papas fritas. El tiempo estimado de preparación es de 10 minutos. Los ingredientes principales que se alistan son papa, aceite y sal. La masa o la base se prepara con anticipación. El relleno se cocina y se deja enfriar antes de usarlo. Se fríe o se cocina en plancha hasta que quede dorado. Se escurre el exceso de grasa y se sirve de inmediato. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "papas",
+        "entradas",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "papas_fritas:preparacion:es",
+      "slug": "papas_fritas",
+      "producto": "Papas fritas",
+      "tipo": "preparacion",
+      "categoria_menu": "entradas"
+    }
+  },
+  {
+    "titulo": "Papas fritas: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2026-03-06T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Papas fritas. ¿Qué ingredientes tiene Papas fritas? Respuesta: lleva papa, aceite y sal. ¿Cuánto tarda en prepararse Papas fritas? Respuesta: tarda aproximadamente 10 minutos. ¿Cuánto cuesta Papas fritas? Respuesta: el precio de referencia es de 10.000 pesos colombianos. ¿Papas fritas es apto para vegetarianos? Respuesta: Sí, según la receta base no incluye carne ni pescado. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "papas",
+        "entradas",
+        "menu",
+        "faq"
+      ],
+      "clave": "papas_fritas:faq:es",
+      "slug": "papas_fritas",
+      "producto": "Papas fritas",
+      "tipo": "faq",
+      "categoria_menu": "entradas"
+    }
+  },
+  {
+    "titulo": "Limonada de coco: descripción",
+    "idioma": "es",
+    "fecha": "2026-03-11T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Limonada de coco es uno de los productos de la categoría bebidas del restaurante. Se prepara con limón, crema de coco, hielo y azúcar. Entre sus ingredientes principales destaca limón. Su tiempo de preparación aproximado es de 5 minutos. El precio de referencia es de 12.000 pesos colombianos. Se sirve fría, con hielo. Según la receta base, este producto no incluye carne ni pescado. Según la receta base, no lleva ingredientes con gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "limonada",
+        "bebidas",
+        "menu"
+      ],
+      "clave": "limonada_coco:descripcion:es",
+      "slug": "limonada_coco",
+      "producto": "Limonada de coco",
+      "tipo": "descripcion",
+      "categoria_menu": "bebidas"
+    }
+  },
+  {
+    "titulo": "Limonada de coco: ingredientes",
+    "idioma": "es",
+    "fecha": "2026-03-16T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Limonada de coco. La receta base lleva limón, crema de coco, hielo y azúcar. Se usa limón como parte de la preparación de Limonada de coco. Se usa crema de coco como parte de la preparación de Limonada de coco. Se usa hielo como parte de la preparación de Limonada de coco. Se usa azúcar como parte de la preparación de Limonada de coco. No lleva lácteos según la receta base. Para retirar un ingrediente como azúcar se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "limonada",
+        "bebidas",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "limonada_coco:ingredientes:es",
+      "slug": "limonada_coco",
+      "producto": "Limonada de coco",
+      "tipo": "ingredientes",
+      "categoria_menu": "bebidas"
+    }
+  },
+  {
+    "titulo": "Limonada de coco: preparación",
+    "idioma": "es",
+    "fecha": "2026-03-21T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Limonada de coco. El tiempo estimado de preparación es de 5 minutos. Los ingredientes principales que se alistan son limón, crema de coco, hielo y azúcar. Las frutas se lavan y se licúan con el líquido base. Se agrega el azúcar al gusto y se mezcla bien. Se cuela la mezcla si es necesario. Se sirve en vaso frío con hielo. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "limonada",
+        "bebidas",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "limonada_coco:preparacion:es",
+      "slug": "limonada_coco",
+      "producto": "Limonada de coco",
+      "tipo": "preparacion",
+      "categoria_menu": "bebidas"
+    }
+  },
+  {
+    "titulo": "Limonada de coco: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2026-03-26T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Limonada de coco. ¿Qué ingredientes tiene Limonada de coco? Respuesta: lleva limón, crema de coco, hielo y azúcar. ¿Cuánto tarda en prepararse Limonada de coco? Respuesta: tarda aproximadamente 5 minutos. ¿Cuánto cuesta Limonada de coco? Respuesta: el precio de referencia es de 12.000 pesos colombianos. ¿Limonada de coco es apto para vegetarianos? Respuesta: Sí, según la receta base no incluye carne ni pescado. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "limonada",
+        "bebidas",
+        "menu",
+        "faq"
+      ],
+      "clave": "limonada_coco:faq:es",
+      "slug": "limonada_coco",
+      "producto": "Limonada de coco",
+      "tipo": "faq",
+      "categoria_menu": "bebidas"
+    }
+  },
+  {
+    "titulo": "Jugo de mora: descripción",
+    "idioma": "es",
+    "fecha": "2026-03-31T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Jugo de mora es uno de los productos de la categoría bebidas del restaurante. Se prepara con mora, agua o leche, azúcar y hielo. Entre sus ingredientes principales destaca mora. Su tiempo de preparación aproximado es de 5 minutos. El precio de referencia es de 9.000 pesos colombianos. Se sirve fría, con hielo. Según la receta base, este producto no incluye carne ni pescado. Según la receta base, no lleva ingredientes con gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "jugo",
+        "bebidas",
+        "menu"
+      ],
+      "clave": "jugo_mora:descripcion:es",
+      "slug": "jugo_mora",
+      "producto": "Jugo de mora",
+      "tipo": "descripcion",
+      "categoria_menu": "bebidas"
+    }
+  },
+  {
+    "titulo": "Jugo de mora: ingredientes",
+    "idioma": "es",
+    "fecha": "2026-04-05T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Jugo de mora. La receta base lleva mora, agua o leche, azúcar y hielo. Se usa mora como parte de la preparación de Jugo de mora. Se usa agua o leche como parte de la preparación de Jugo de mora. Se usa azúcar como parte de la preparación de Jugo de mora. Se usa hielo como parte de la preparación de Jugo de mora. Contiene lácteos según la receta base. Para retirar un ingrediente como hielo se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "jugo",
+        "bebidas",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "jugo_mora:ingredientes:es",
+      "slug": "jugo_mora",
+      "producto": "Jugo de mora",
+      "tipo": "ingredientes",
+      "categoria_menu": "bebidas"
+    }
+  },
+  {
+    "titulo": "Jugo de mora: preparación",
+    "idioma": "es",
+    "fecha": "2026-04-10T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Jugo de mora. El tiempo estimado de preparación es de 5 minutos. Los ingredientes principales que se alistan son mora, agua o leche, azúcar y hielo. Las frutas se lavan y se licúan con el líquido base. Se agrega el azúcar al gusto y se mezcla bien. Se cuela la mezcla si es necesario. Se sirve en vaso frío con hielo. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "jugo",
+        "bebidas",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "jugo_mora:preparacion:es",
+      "slug": "jugo_mora",
+      "producto": "Jugo de mora",
+      "tipo": "preparacion",
+      "categoria_menu": "bebidas"
+    }
+  },
+  {
+    "titulo": "Jugo de mora: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2026-04-15T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Jugo de mora. ¿Qué ingredientes tiene Jugo de mora? Respuesta: lleva mora, agua o leche, azúcar y hielo. ¿Cuánto tarda en prepararse Jugo de mora? Respuesta: tarda aproximadamente 5 minutos. ¿Cuánto cuesta Jugo de mora? Respuesta: el precio de referencia es de 9.000 pesos colombianos. ¿Jugo de mora es apto para vegetarianos? Respuesta: Sí, según la receta base no incluye carne ni pescado. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "jugo",
+        "bebidas",
+        "menu",
+        "faq"
+      ],
+      "clave": "jugo_mora:faq:es",
+      "slug": "jugo_mora",
+      "producto": "Jugo de mora",
+      "tipo": "faq",
+      "categoria_menu": "bebidas"
+    }
+  },
+  {
+    "titulo": "Brownie con helado: descripción",
+    "idioma": "es",
+    "fecha": "2026-04-20T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Brownie con helado es uno de los productos de la categoría postres del restaurante. Se prepara con chocolate, harina, huevo, mantequilla y helado de vainilla. Entre sus ingredientes principales destaca chocolate. Su tiempo de preparación aproximado es de 10 minutos. El precio de referencia es de 16.000 pesos colombianos. Se sirve como postre al final de la comida. Según la receta base, este producto no incluye carne ni pescado. Según la receta base, contiene gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "brownie",
+        "postres",
+        "menu"
+      ],
+      "clave": "brownie_helado:descripcion:es",
+      "slug": "brownie_helado",
+      "producto": "Brownie con helado",
+      "tipo": "descripcion",
+      "categoria_menu": "postres"
+    }
+  },
+  {
+    "titulo": "Brownie con helado: ingredientes",
+    "idioma": "es",
+    "fecha": "2026-04-25T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Brownie con helado. La receta base lleva chocolate, harina, huevo, mantequilla y helado de vainilla. Se usa chocolate como parte de la preparación de Brownie con helado. Se usa harina como parte de la preparación de Brownie con helado. Se usa huevo como parte de la preparación de Brownie con helado. Se usa mantequilla como parte de la preparación de Brownie con helado. Se usa helado de vainilla como parte de la preparación de Brownie con helado. Contiene lácteos según la receta base. Para retirar un ingrediente como helado de vainilla se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "brownie",
+        "postres",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "brownie_helado:ingredientes:es",
+      "slug": "brownie_helado",
+      "producto": "Brownie con helado",
+      "tipo": "ingredientes",
+      "categoria_menu": "postres"
+    }
+  },
+  {
+    "titulo": "Brownie con helado: preparación",
+    "idioma": "es",
+    "fecha": "2026-04-30T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Brownie con helado. El tiempo estimado de preparación es de 10 minutos. Los ingredientes principales que se alistan son chocolate, harina, huevo, mantequilla y helado de vainilla. Los ingredientes secos y húmedos se miden y se mezclan por separado. La preparación se hornea o se refrigera según la receta. Se deja reposar o enfriar antes de cortar. Se decora y se sirve en porciones individuales. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "brownie",
+        "postres",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "brownie_helado:preparacion:es",
+      "slug": "brownie_helado",
+      "producto": "Brownie con helado",
+      "tipo": "preparacion",
+      "categoria_menu": "postres"
+    }
+  },
+  {
+    "titulo": "Brownie con helado: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2026-05-05T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Brownie con helado. ¿Qué ingredientes tiene Brownie con helado? Respuesta: lleva chocolate, harina, huevo, mantequilla y helado de vainilla. ¿Cuánto tarda en prepararse Brownie con helado? Respuesta: tarda aproximadamente 10 minutos. ¿Cuánto cuesta Brownie con helado? Respuesta: el precio de referencia es de 16.000 pesos colombianos. ¿Brownie con helado es apto para vegetarianos? Respuesta: Sí, según la receta base no incluye carne ni pescado. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "brownie",
+        "postres",
+        "menu",
+        "faq"
+      ],
+      "clave": "brownie_helado:faq:es",
+      "slug": "brownie_helado",
+      "producto": "Brownie con helado",
+      "tipo": "faq",
+      "categoria_menu": "postres"
+    }
+  },
+  {
+    "titulo": "Cheesecake de maracuyá: descripción",
+    "idioma": "es",
+    "fecha": "2026-05-10T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Cheesecake de maracuyá es uno de los productos de la categoría postres del restaurante. Se prepara con queso crema, galleta, maracuyá, azúcar y mantequilla. Entre sus ingredientes principales destaca queso crema. Su tiempo de preparación aproximado es de 5 minutos. El precio de referencia es de 17.000 pesos colombianos. Se sirve como postre al final de la comida. Según la receta base, este producto no incluye carne ni pescado. Según la receta base, contiene gluten. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "cheesecake",
+        "postres",
+        "menu"
+      ],
+      "clave": "cheesecake_maracuya:descripcion:es",
+      "slug": "cheesecake_maracuya",
+      "producto": "Cheesecake de maracuyá",
+      "tipo": "descripcion",
+      "categoria_menu": "postres"
+    }
+  },
+  {
+    "titulo": "Cheesecake de maracuyá: ingredientes",
+    "idioma": "es",
+    "fecha": "2026-05-15T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Ficha de ingredientes de Cheesecake de maracuyá. La receta base lleva queso crema, galleta, maracuyá, azúcar y mantequilla. Se usa queso crema como parte de la preparación de Cheesecake de maracuyá. Se usa galleta como parte de la preparación de Cheesecake de maracuyá. Se usa maracuyá como parte de la preparación de Cheesecake de maracuyá. Se usa azúcar como parte de la preparación de Cheesecake de maracuyá. Se usa mantequilla como parte de la preparación de Cheesecake de maracuyá. Contiene lácteos según la receta base. Para retirar un ingrediente como mantequilla se debe avisar a la cocina antes de preparar el pedido. La información de ingredientes debe verificarse en la ficha oficial antes de informar sobre alérgenos.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "ingredientes",
+      "etiquetas": [
+        "cheesecake",
+        "postres",
+        "menu",
+        "ingredientes"
+      ],
+      "clave": "cheesecake_maracuya:ingredientes:es",
+      "slug": "cheesecake_maracuya",
+      "producto": "Cheesecake de maracuyá",
+      "tipo": "ingredientes",
+      "categoria_menu": "postres"
+    }
+  },
+  {
+    "titulo": "Cheesecake de maracuyá: preparación",
+    "idioma": "es",
+    "fecha": "2026-05-20T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preparación de Cheesecake de maracuyá. El tiempo estimado de preparación es de 5 minutos. Los ingredientes principales que se alistan son queso crema, galleta, maracuyá, azúcar y mantequilla. Los ingredientes secos y húmedos se miden y se mezclan por separado. La preparación se hornea o se refrigera según la receta. Se deja reposar o enfriar antes de cortar. Se decora y se sirve en porciones individuales. El plato se revisa antes de salir de la cocina para confirmar que está completo.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preparacion",
+      "etiquetas": [
+        "cheesecake",
+        "postres",
+        "menu",
+        "preparacion"
+      ],
+      "clave": "cheesecake_maracuya:preparacion:es",
+      "slug": "cheesecake_maracuya",
+      "producto": "Cheesecake de maracuyá",
+      "tipo": "preparacion",
+      "categoria_menu": "postres"
+    }
+  },
+  {
+    "titulo": "Cheesecake de maracuyá: preguntas frecuentes",
+    "idioma": "es",
+    "fecha": "2026-05-25T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Preguntas frecuentes sobre Cheesecake de maracuyá. ¿Qué ingredientes tiene Cheesecake de maracuyá? Respuesta: lleva queso crema, galleta, maracuyá, azúcar y mantequilla. ¿Cuánto tarda en prepararse Cheesecake de maracuyá? Respuesta: tarda aproximadamente 5 minutos. ¿Cuánto cuesta Cheesecake de maracuyá? Respuesta: el precio de referencia es de 17.000 pesos colombianos. ¿Cheesecake de maracuyá es apto para vegetarianos? Respuesta: Sí, según la receta base no incluye carne ni pescado. ¿Dónde se verifican los alérgenos? Respuesta: en la ficha oficial de ingredientes del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "preguntas-frecuentes",
+      "etiquetas": [
+        "cheesecake",
+        "postres",
+        "menu",
+        "faq"
+      ],
+      "clave": "cheesecake_maracuya:faq:es",
+      "slug": "cheesecake_maracuya",
+      "producto": "Cheesecake de maracuyá",
+      "tipo": "faq",
+      "categoria_menu": "postres"
+    }
+  },
+  {
+    "titulo": "Classic burger: description",
+    "idioma": "en",
+    "fecha": "2026-05-30T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Classic burger is one of the restaurant products in the burgers category. It is made with beef patty, brioche bun, cheddar cheese, lettuce and tomato. The main ingredient is beef patty. The approximate preparation time is 15 minutes. The dish is checked in the kitchen before it is served. Ingredient information must be verified in the official sheet before giving allergen advice.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "hamburguesa",
+        "burgers",
+        "menu"
+      ],
+      "clave": "hamburguesa_clasica:descripcion:en",
+      "slug": "hamburguesa_clasica",
+      "producto": "Classic burger",
+      "tipo": "descripcion",
+      "categoria_menu": "burgers"
+    }
+  },
+  {
+    "titulo": "Vegetarian burger: description",
+    "idioma": "en",
+    "fecha": "2026-06-04T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Vegetarian burger is one of the restaurant products in the burgers category. It is made with chickpea patty, whole wheat bun, avocado, lettuce and tomato. The main ingredient is chickpea patty. The approximate preparation time is 15 minutes. The dish is checked in the kitchen before it is served. Ingredient information must be verified in the official sheet before giving allergen advice.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "hamburguesa",
+        "burgers",
+        "menu"
+      ],
+      "clave": "hamburguesa_vegetariana:descripcion:en",
+      "slug": "hamburguesa_vegetariana",
+      "producto": "Vegetarian burger",
+      "tipo": "descripcion",
+      "categoria_menu": "burgers"
+    }
+  },
+  {
+    "titulo": "Margherita pizza: description",
+    "idioma": "en",
+    "fecha": "2026-06-09T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Margherita pizza is one of the restaurant products in the pizzas category. It is made with handmade dough, tomato sauce, mozzarella cheese and basil. The main ingredient is handmade dough. The approximate preparation time is 20 minutes. The dish is checked in the kitchen before it is served. Ingredient information must be verified in the official sheet before giving allergen advice.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "pizza",
+        "pizzas",
+        "menu"
+      ],
+      "clave": "pizza_margarita:descripcion:en",
+      "slug": "pizza_margarita",
+      "producto": "Margherita pizza",
+      "tipo": "descripcion",
+      "categoria_menu": "pizzas"
+    }
+  },
+  {
+    "titulo": "Pasta carbonara: description",
+    "idioma": "en",
+    "fecha": "2026-06-14T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Pasta carbonara is one of the restaurant products in the pastas category. It is made with spaghetti, bacon, egg, parmesan cheese and black pepper. The main ingredient is spaghetti. The approximate preparation time is 18 minutes. The dish is checked in the kitchen before it is served. Ingredient information must be verified in the official sheet before giving allergen advice.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "pasta",
+        "pastas",
+        "menu"
+      ],
+      "clave": "pasta_carbonara:descripcion:en",
+      "slug": "pasta_carbonara",
+      "producto": "Pasta carbonara",
+      "tipo": "descripcion",
+      "categoria_menu": "pastas"
+    }
+  },
+  {
+    "titulo": "Caesar salad: description",
+    "idioma": "en",
+    "fecha": "2026-06-19T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Caesar salad is one of the restaurant products in the salads category. It is made with romaine lettuce, grilled chicken, croutons, parmesan cheese and Caesar dressing. The main ingredient is romaine lettuce. The approximate preparation time is 10 minutes. The dish is checked in the kitchen before it is served. Ingredient information must be verified in the official sheet before giving allergen advice.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "ensalada",
+        "salads",
+        "menu"
+      ],
+      "clave": "ensalada_cesar:descripcion:en",
+      "slug": "ensalada_cesar",
+      "producto": "Caesar salad",
+      "tipo": "descripcion",
+      "categoria_menu": "salads"
+    }
+  },
+  {
+    "titulo": "Bandeja paisa: description",
+    "idioma": "en",
+    "fecha": "2026-06-24T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Bandeja paisa is one of the restaurant products in the main dishes category. It is made with beans, rice, ground beef, fried pork rind, fried egg, ripe plantain, avocado and arepa. The main ingredient is beans. The approximate preparation time is 25 minutes. The dish is checked in the kitchen before it is served. Ingredient information must be verified in the official sheet before giving allergen advice.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "bandeja",
+        "main dishes",
+        "menu"
+      ],
+      "clave": "bandeja_paisa:descripcion:en",
+      "slug": "bandeja_paisa",
+      "producto": "Bandeja paisa",
+      "tipo": "descripcion",
+      "categoria_menu": "main dishes"
+    }
+  },
+  {
+    "titulo": "Grilled salmon: description",
+    "idioma": "en",
+    "fecha": "2026-06-29T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Grilled salmon is one of the restaurant products in the main dishes category. It is made with salmon fillet, lemon, butter, sauteed vegetables and steamed potato. The main ingredient is salmon fillet. The approximate preparation time is 20 minutes. The dish is checked in the kitchen before it is served. Ingredient information must be verified in the official sheet before giving allergen advice.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "salmon",
+        "main dishes",
+        "menu"
+      ],
+      "clave": "salmon_plancha:descripcion:en",
+      "slug": "salmon_plancha",
+      "producto": "Grilled salmon",
+      "tipo": "descripcion",
+      "categoria_menu": "main dishes"
+    }
+  },
+  {
+    "titulo": "Beef empanadas: description",
+    "idioma": "en",
+    "fecha": "2026-07-04T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Beef empanadas is one of the restaurant products in the starters category. It is made with corn dough, beef, potato, onion and chili sauce. The main ingredient is corn dough. The approximate preparation time is 12 minutes. The dish is checked in the kitchen before it is served. Ingredient information must be verified in the official sheet before giving allergen advice.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "empanadas",
+        "starters",
+        "menu"
+      ],
+      "clave": "empanadas_carne:descripcion:en",
+      "slug": "empanadas_carne",
+      "producto": "Beef empanadas",
+      "tipo": "descripcion",
+      "categoria_menu": "starters"
+    }
+  },
+  {
+    "titulo": "Coconut lemonade: description",
+    "idioma": "en",
+    "fecha": "2026-07-09T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Coconut lemonade is one of the restaurant products in the drinks category. It is made with lemon, coconut cream, ice and sugar. The main ingredient is lemon. The approximate preparation time is 5 minutes. The dish is checked in the kitchen before it is served. Ingredient information must be verified in the official sheet before giving allergen advice.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "limonada",
+        "drinks",
+        "menu"
+      ],
+      "clave": "limonada_coco:descripcion:en",
+      "slug": "limonada_coco",
+      "producto": "Coconut lemonade",
+      "tipo": "descripcion",
+      "categoria_menu": "drinks"
+    }
+  },
+  {
+    "titulo": "Brownie with ice cream: description",
+    "idioma": "en",
+    "fecha": "2026-07-14T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Brownie with ice cream is one of the restaurant products in the desserts category. It is made with chocolate, flour, egg, butter and vanilla ice cream. The main ingredient is chocolate. The approximate preparation time is 10 minutes. The dish is checked in the kitchen before it is served. Ingredient information must be verified in the official sheet before giving allergen advice.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "productos",
+      "etiquetas": [
+        "brownie",
+        "desserts",
+        "menu"
+      ],
+      "clave": "brownie_helado:descripcion:en",
+      "slug": "brownie_helado",
+      "producto": "Brownie with ice cream",
+      "tipo": "descripcion",
+      "categoria_menu": "desserts"
+    }
+  },
+  {
+    "titulo": "Política de alérgenos y dietas especiales",
+    "idioma": "es",
+    "fecha": "2026-07-19T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Política de alérgenos y dietas especiales. Este documento reúne las reglas que siguen el personal de sala y el personal de cocina cuando un cliente pregunta por alérgenos, intolerancias o dietas especiales. La información se basa en las recetas base de la carta y en las fichas oficiales de ingredientes. Ninguna recomendación de este documento reemplaza la confirmación de la cocina antes de aceptar un pedido.\n\nAlcance. Los alérgenos que se consultan con mayor frecuencia en el restaurante son el gluten, los lácteos, el huevo y el pescado. También son frecuentes las preguntas sobre dietas vegetarianas. Cuando un cliente menciona una alergia que no aparece en este documento, el personal la trata con el mismo cuidado y consulta la ficha completa del producto.\n\nProtocolo en sala. Cuando un cliente informa una alergia, el mesero debe anotarla en la comanda con la palabra ALERGIA en mayúsculas y avisar en persona al jefe de cocina antes de enviar el pedido. El mesero no debe asegurar que un plato es seguro sin la confirmación de la cocina. Si el cliente tiene dudas, se le ofrece leer la ficha oficial de ingredientes del producto y se le explica que las recetas pueden cambiar.\n\nGluten y enfermedad celíaca. Las personas celíacas no pueden consumir trigo, cebada ni centeno. La carta no tiene una cocina separada sin gluten, por eso se habla de platos sin ingredientes con gluten en la receta base y no de platos certificados. Platos fuertes y sopas sin ingredientes con gluten en la receta base: Bandeja paisa, Sancocho de gallina, Ajiaco santafereño, Tacos de pollo, Salmón a la plancha y Pechuga a la plancha.\n\nProductos con gluten. Contienen gluten Hamburguesa clásica, Hamburguesa BBQ, Hamburguesa vegetariana, Pizza margarita, Pizza hawaiana, Pizza pepperoni, Pasta carbonara, Pasta boloñesa, Lasaña de carne, Ensalada César, Burrito de res, Brownie con helado y Cheesecake de maracuyá. La Ensalada César contiene gluten por los crutones y puede pedirse sin ellos, avisando a la cocina. Estos productos no deben recomendarse a personas celíacas.\n\nOtras opciones sin gluten. Entradas, ensaladas y bebidas sin ingredientes con gluten en la receta base: Ensalada mediterránea, Empanadas de carne, Arepa con queso, Papas fritas, Limonada de coco y Jugo de mora. Las papas fritas y las empanadas se fríen en el mismo aceite, por lo que existe riesgo de contaminación cruzada y se debe informar al cliente antes de servirlas a una persona celíaca.\n\nProtocolo en cocina. Al recibir una comanda con alergia, el jefe de cocina revisa la ficha del producto, prepara el plato con utensilios limpios y lo entrega en un plato marcado. Si la cocina no puede garantizar la preparación, el jefe de cocina lo informa al mesero y se le ofrece al cliente otra opción de la carta.\n\nLácteos. Los productos con lácteos en la receta base son Hamburguesa clásica, Pizza margarita, Pizza hawaiana, Pizza pepperoni, Pasta carbonara, Lasaña de carne, Ensalada César, Ensalada mediterránea, Arepa con queso, Burrito de res, Salmón a la plancha, Jugo de mora, Brownie con helado y Cheesecake de maracuyá. El Jugo de mora puede prepararse en agua para evitar la leche si el cliente lo pide.\n\nHuevo y pescado. Contienen huevo Pasta carbonara, Bandeja paisa y Brownie con helado. El único plato con pescado es Salmón a la plancha.\n\nOpciones vegetarianas. Según las recetas base, no incluyen carne ni pescado Hamburguesa vegetariana, Pizza margarita, Ensalada mediterránea, Arepa con queso, Papas fritas, Limonada de coco, Jugo de mora, Brownie con helado y Cheesecake de maracuyá. La Hamburguesa vegetariana se prepara en la misma plancha que las demás hamburguesas, por lo que se limpia la superficie antes de cocinarla.\n\nActualización. Cada cambio de receta debe reflejarse en la ficha oficial y en esta política. La revisión se hace al inicio de cada mes y la aprueba el jefe de cocina. Si una ficha y esta política no coinciden, prevalece la ficha más reciente y se informa al administrador del restaurante.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "politicas",
+      "etiquetas": [
+        "politicas",
+        "documento-largo"
+      ],
+      "clave": "politica_alergenos:guia:es",
+      "slug": "politica_alergenos",
+      "producto": "Política de alérgenos y dietas especiales",
+      "tipo": "guia",
+      "categoria_menu": "politicas"
+    }
+  },
+  {
+    "titulo": "Allergen and dietary policy",
+    "idioma": "en",
+    "fecha": "2026-07-24T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Allergen and dietary policy. This document describes the rules that front of house staff and kitchen staff follow when a customer asks about allergens, intolerances or special diets. The information is based on the base recipes of the menu and on the official ingredient sheets. No recommendation in this document replaces confirmation from the kitchen before an order is accepted.\n\nScope. The allergens most often asked about in the restaurant are gluten, dairy, egg and fish. Questions about vegetarian diets are also common. When a customer mentions an allergy that is not covered here, staff must treat it with the same care and check the full product sheet.\n\nFront of house protocol. When a customer reports an allergy, the waiter must write the word ALLERGY in capital letters on the order ticket and tell the head chef in person before sending the order. The waiter must never state that a dish is safe without confirmation from the kitchen. If the customer has doubts, the waiter offers the official ingredient sheet of the product.\n\nGluten. The restaurant has no separate gluten free kitchen. Dishes without gluten ingredients in the base recipe are Mediterranean salad, Bandeja paisa, Hen sancocho soup, Ajiaco soup, Beef empanadas, Arepa with cheese, Chicken tacos, Grilled salmon, Grilled chicken breast, French fries, Coconut lemonade and Blackberry juice. French fries and beef empanadas are fried in the same oil, so there is a risk of cross contamination.\n\nProducts with gluten. The following products contain gluten: Classic burger, BBQ burger, Vegetarian burger, Margherita pizza, Hawaiian pizza, Pepperoni pizza, Pasta carbonara, Bolognese pasta, Beef lasagna, Caesar salad, Beef burrito, Brownie with ice cream and Passion fruit cheesecake. These products must not be recommended to people with celiac disease.\n\nKitchen protocol. When the kitchen receives an order marked with an allergy, the head chef checks the product sheet, prepares the dish with clean utensils and sends it on a marked plate. If the kitchen cannot guarantee the preparation, the head chef tells the waiter and the customer is offered another option.\n\nDairy. Products with dairy in the base recipe are Classic burger, Margherita pizza, Hawaiian pizza, Pepperoni pizza, Pasta carbonara, Beef lasagna, Caesar salad, Mediterranean salad, Arepa with cheese, Beef burrito, Grilled salmon, Blackberry juice, Brownie with ice cream and Passion fruit cheesecake. Blackberry juice can be made with water instead of milk on request.\n\nEgg, fish and vegetarian options. Dishes with egg are Pasta carbonara, Bandeja paisa and Brownie with ice cream. The only dish with fish is the grilled salmon. According to the base recipes, the following products contain no meat or fish: Vegetarian burger, Margherita pizza, Mediterranean salad, Arepa with cheese, French fries, Coconut lemonade, Blackberry juice, Brownie with ice cream and Passion fruit cheesecake. The vegetarian burger is cooked on the same griddle as the other burgers, so the surface is cleaned before cooking it.\n\nCommunication with customers. Staff must use simple words, avoid promising that a dish is completely free of an allergen and always explain that recipes can change. If a customer asks for a written list of ingredients, the waiter brings a printed copy of the official sheet. Any complaint related to allergens is recorded in writing on the same day and reviewed by the manager.\n\nUpdates. Every recipe change must be reflected in the official sheet and in this policy. The review takes place at the beginning of each month and is approved by the head chef. If a sheet and this policy disagree, the most recent sheet prevails and the restaurant manager is informed.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "politicas",
+      "etiquetas": [
+        "politicas",
+        "documento-largo"
+      ],
+      "clave": "politica_alergenos:guia:en",
+      "slug": "politica_alergenos",
+      "producto": "Allergen and dietary policy",
+      "tipo": "guia",
+      "categoria_menu": "politicas"
+    }
+  },
+  {
+    "titulo": "Guía de preparación de la cocina caliente",
+    "idioma": "es",
+    "fecha": "2026-07-29T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Guía de preparación de la cocina caliente. Esta guía resume el orden de trabajo de la cocina caliente, los pasos de cada familia de platos y los tiempos de referencia que se informan al cliente. Los tiempos cuentan desde que la comanda llega a la cocina hasta que el plato sale a la mesa.\n\nFamilia hamburguesas. La carne se sazona con sal y pimienta y se cocina en plancha caliente por ambos lados. El pan se tuesta ligeramente para conservar su textura. Los vegetales se lavan y se cortan justo antes de armar el plato. Al final se arma por capas y se sirve de inmediato. Tiempos de referencia: Hamburguesa clásica: 15 minutos. Hamburguesa BBQ: 18 minutos. Hamburguesa vegetariana: 15 minutos.\n\nFamilia pizzas. La masa se estira a mano y se deja reposar unos minutos. Se extiende la salsa de tomate sobre la masa y se agregan los ingredientes. La pizza se hornea a alta temperatura hasta que el queso se derrite y los bordes se doran. Se corta en porciones antes de llevarla a la mesa. Tiempos de referencia: Pizza margarita: 20 minutos. Pizza hawaiana: 20 minutos. Pizza pepperoni: 20 minutos.\n\nFamilia pastas. La pasta se cocina en agua con sal hasta que quede al dente. La salsa se prepara por separado en una sartén a fuego medio. La pasta se mezcla con la salsa para que absorba el sabor. El plato se termina con queso y se sirve enseguida. Tiempos de referencia: Pasta carbonara: 18 minutos. Pasta boloñesa: 18 minutos. Lasaña de carne: 25 minutos.\n\nFamilia platos fuertes. Cada componente del plato se cocina por separado para controlar su punto. Las proteínas se sazonan y se cocinan hasta alcanzar el punto indicado. Los acompañamientos se calientan y se preparan al mismo tiempo. El plato se arma en la cocina y se revisa antes de salir. Tiempos de referencia: Bandeja paisa: 25 minutos. Tacos de pollo: 15 minutos. Burrito de res: 15 minutos. Salmón a la plancha: 20 minutos. Pechuga a la plancha: 20 minutos.\n\nFamilia sopas. Se hierve el caldo a fuego lento con la proteína principal. Se agregan los tubérculos y vegetales según su tiempo de cocción. La sopa se sazona y se deja hervir despacio hasta que espese. Se sirve caliente con el acompañamiento tradicional. Tiempos de referencia: Sancocho de gallina: 40 minutos. Ajiaco santafereño: 35 minutos.\n\nFamilia entradas. La masa o la base se prepara con anticipación. El relleno se cocina y se deja enfriar antes de usarlo. Se fríe o se cocina en plancha hasta que quede dorado. Se escurre el exceso de grasa y se sirve de inmediato. Tiempos de referencia: Empanadas de carne: 12 minutos. Arepa con queso: 8 minutos. Papas fritas: 10 minutos.\n\nOrden de salida. Cuando una mesa pide varios platos, la cocina empieza por el de mayor tiempo de preparación para que todos salgan juntos. Las sopas se mantienen calientes en baño maría y se sirven al final para que lleguen a la temperatura correcta.\n\nLimpieza. Al terminar cada turno se limpian la plancha, el horno y las freidoras. El aceite de las freidoras se cambia cada dos días o antes si cambia de color.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "documento-largo"
+      ],
+      "clave": "guia_cocina:guia:es",
+      "slug": "guia_cocina",
+      "producto": "Guía de preparación de la cocina caliente",
+      "tipo": "guia",
+      "categoria_menu": "guias"
+    }
+  },
+  {
+    "titulo": "Guía de bebidas y postres",
+    "idioma": "es",
+    "fecha": "2026-08-03T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Guía de bebidas y postres. Esta guía explica cómo se preparan y se sirven las bebidas naturales y los postres de la carta, y qué debe revisar el personal antes de llevarlos a la mesa.\n\nFamilia bebidas. Las frutas se lavan y se licúan con el líquido base. Se agrega el azúcar al gusto y se mezcla bien. Se cuela la mezcla si es necesario. Se sirve en vaso frío con hielo. Se sirve fría, con hielo.\n\nLimonada de coco. Se prepara con limón, crema de coco, hielo y azúcar. Su tiempo de preparación aproximado es de 5 minutos. El precio de referencia es de 12.000 pesos colombianos.\n\nJugo de mora. Se prepara con mora, agua o leche, azúcar y hielo. Su tiempo de preparación aproximado es de 5 minutos. El precio de referencia es de 9.000 pesos colombianos.\n\nFamilia postres. Los ingredientes secos y húmedos se miden y se mezclan por separado. La preparación se hornea o se refrigera según la receta. Se deja reposar o enfriar antes de cortar. Se decora y se sirve en porciones individuales. Se sirve como postre al final de la comida.\n\nBrownie con helado. Se prepara con chocolate, harina, huevo, mantequilla y helado de vainilla. Su tiempo de preparación aproximado es de 10 minutos. El precio de referencia es de 16.000 pesos colombianos.\n\nCheesecake de maracuyá. Se prepara con queso crema, galleta, maracuyá, azúcar y mantequilla. Su tiempo de preparación aproximado es de 5 minutos. El precio de referencia es de 17.000 pesos colombianos.\n\nPresentación. Las bebidas se sirven en vaso frío y con pitillo de papel. Los postres se sirven en plato pequeño, con cubierto de postre, y se llevan a la mesa solo cuando los platos fuertes ya se retiraron. Si el cliente pide el postre para llevar, se empaca en recipiente cerrado.\n\nBebidas sin azúcar. Cualquier jugo natural o limonada puede prepararse sin azúcar si el cliente lo pide. En ese caso el mesero lo anota en la comanda y el bartender endulza solo con la fruta. Las bebidas se preparan al momento y no se guardan de un turno a otro.\n\nControl de calidad. Antes de servir, el personal revisa que la bebida esté fría, que el vaso esté limpio y que el postre tenga la porción correcta. Si un postre se ve dañado o con la decoración incompleta, se reemplaza antes de llevarlo a la mesa. Las frutas se compran dos veces por semana y se revisan al recibirlas.\n\nConservación. Los postres refrigerados se guardan entre dos y cuatro grados y se descartan al tercer día. El helado se mantiene congelado y se sirve justo antes de llevar el plato a la mesa.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "documento-largo"
+      ],
+      "clave": "guia_bebidas_postres:guia:es",
+      "slug": "guia_bebidas_postres",
+      "producto": "Guía de bebidas y postres",
+      "tipo": "guia",
+      "categoria_menu": "guias"
+    }
+  },
+  {
+    "titulo": "Guía de servicio en sala",
+    "idioma": "es",
+    "fecha": "2026-08-08T10:00:00",
+    "fuente": "Contenido elaborado y revisado por el grupo (corpus ficticio con fines academicos)",
+    "contenido_texto": "Guía de servicio en sala. Esta guía describe cómo se atiende a los clientes desde que llegan al restaurante hasta que pagan la cuenta. Su objetivo es que el servicio sea ordenado y que la información que se da al cliente coincida con las fichas oficiales.\n\nRecepción. El anfitrión saluda al cliente, pregunta el número de personas y asigna una mesa disponible. Si no hay mesas libres, registra el nombre del cliente en la lista de espera y le informa el tiempo estimado.\n\nToma del pedido. El mesero entrega la carta, explica los platos del día y responde preguntas sobre ingredientes usando las fichas oficiales. Antes de anotar el pedido pregunta si alguien en la mesa tiene alergias o sigue una dieta especial.\n\nTiempos. El mesero informa al cliente el tiempo de preparación de los platos que tardan más de veinte minutos. Si un plato se demora más de lo previsto, el mesero avisa a la mesa y ofrece una bebida mientras espera.\n\nEntrega de platos. Los platos se sirven por la derecha y se retiran cuando todos los comensales terminan. Los platos marcados por alergia los lleva el mismo mesero que tomó el pedido.\n\nCuenta y pago. La cuenta se entrega cuando el cliente la pide. El restaurante recibe efectivo, tarjeta débito y tarjeta crédito. La propina es voluntaria y se informa al cliente que no está incluida en el precio.\n\nMesas grandes. Para grupos de más de ocho personas se asigna un mesero principal y uno de apoyo. El mesero principal toma todo el pedido y lo envía a la cocina en una sola comanda para que los platos salgan al mismo tiempo. Si el grupo celebra un cumpleaños, el postre se lleva al final con una vela, siempre que el cliente lo haya pedido.\n\nPedidos para llevar. Los pedidos para llevar se registran en la caja con el nombre del cliente y la hora de recogida. La cocina empaca cada plato en recipiente cerrado y marca los que tienen alergias. El cliente revisa el pedido antes de pagar.\n\nCierre del turno. Al final del turno cada mesero entrega sus comandas, revisa que no queden cuentas abiertas y deja su sección limpia. El administrador revisa los reclamos del día y las alertas de alérgenos registradas.\n\nReclamos. Si un cliente presenta un reclamo, el mesero escucha, ofrece una solución inmediata y avisa al administrador. Todo reclamo relacionado con alérgenos se registra por escrito el mismo día.",
+    "metadatos": {
+      "autor": "Equipo GastroGuia",
+      "categoria": "guias",
+      "etiquetas": [
+        "guias",
+        "documento-largo"
+      ],
+      "clave": "guia_servicio:guia:es",
+      "slug": "guia_servicio",
+      "producto": "Guía de servicio en sala",
+      "tipo": "guia",
+      "categoria_menu": "guias"
+    }
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "vector_index": {
+    "coleccion": "chunks",
+    "type": "vectorSearch",
+    "definition": {
+      "fields": [
+        {
+          "type": "vector",
+          "path": "embedding",
+          "numDimensions": 384,
+          "similarity": "cosine"
+        },
+        {
+          "type": "filter",
+          "path": "idioma"
+        },
+        {
+          "type": "filter",
+          "path": "fecha"
+        },
+        {
+          "type": "filter",
+          "path": "estrategia_chunking"
+        }
+      ]
+    }
+  },
+  "vector_index_img": {
+    "coleccion": "imagenes",
+    "type": "vectorSearch",
+    "definition": {
+      "fields": [
+        {
+          "type": "vector",
+          "path": "embedding",
+          "numDimensions": 512,
+          "similarity": "cosine"
+        }
+      ]
+    }
+  }
+}

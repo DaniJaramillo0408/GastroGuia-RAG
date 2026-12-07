@@ -1,0 +1,20 @@
+{
+  "fixed-size": {
+    "fragmentacion_s": 5.07,
+    "embeddings_s": 4.01,
+    "chunks": 224,
+    "truncados": 0
+  },
+  "sentence-aware": {
+    "fragmentacion_s": 0.65,
+    "embeddings_s": 3.69,
+    "chunks": 305,
+    "truncados": 0
+  },
+  "semantic": {
+    "fragmentacion_s": 4.93,
+    "embeddings_s": 5.23,
+    "chunks": 782,
+    "truncados": 0
+  }
+}

@@ -1,0 +1,36 @@
+Fecha de verificacion: 2026-12-06T21:20:13
+Python: 3.14.7 (Windows)
+pymongo: 4.18.3
+fastapi: 0.143.0
+uvicorn: 0.54.0
+sentence-transformers: 6.1.0
+langchain-text-splitters: 1.2.0
+nltk: 3.10.4
+pillow: 12.3.0
+groq: 1.7.0
+python-dotenv: 1.2.4
+MongoDB (servidor): 8.0.39-patch-a3d00565977
+Replica set: atlas-mp81qf-shard-0 | nodos: 3
+Base de datos: GastroGuiaRAG
+Modelo de texto: paraphrase-multilingual-MiniLM-L12-v2
+Modelo de imagen: clip-ViT-B-32
+Modelo CLIP para texto: sentence-transformers/clip-ViT-B-32-multilingual-v1
+
+Colecciones:
+  chunks: 1311 documentos | validador: si (strict)
+    indice _id_: {'_id': 1}
+    indice idx_doc_estrategia: {'doc_id': 1, 'estrategia_chunking': 1}
+    indice vectorial vector_index: READY
+  consultas: 9 documentos | validador: si (strict)
+    indice _id_: {'_id': 1}
+    indice idx_usuario_fecha: {'user_id': 1, 'fecha': -1}
+  documentos: 115 documentos | validador: si (strict)
+    indice _id_: {'_id': 1}
+    indice idx_fecha_idioma: {'fecha': 1, 'idioma': 1}
+    indice idx_texto: {'_fts': 'text', '_ftsx': 1}
+  imagenes: 0 documentos | validador: si (strict)
+    indice _id_: {'_id': 1}
+    indice idx_imagen_doc: {'doc_id': 1}
+    indice vectorial vector_index_img: READY
+  usuarios: 1 documentos | validador: si (strict)
+    indice _id_: {'_id': 1}

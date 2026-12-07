@@ -1,0 +1,257 @@
+[
+  {
+    "id": 1,
+    "tipo": "hecho",
+    "pregunta": "¿Qué queso lleva la hamburguesa clásica?",
+    "idioma": null,
+    "respuesta_esperada": "Queso cheddar.",
+    "claves_respuesta": [
+      "cheddar"
+    ],
+    "pasajes": [
+      [
+        {
+          "doc": "hamburguesa_clasica:ingredientes:es",
+          "texto": "Se usa queso cheddar como parte de la preparación de Hamburguesa clásica."
+        },
+        {
+          "doc": "hamburguesa_clasica:descripcion:es",
+          "texto": "Se prepara con carne de res, pan brioche, queso cheddar, lechuga y tomate."
+        },
+        {
+          "doc": "hamburguesa_clasica:faq:es",
+          "texto": "¿Qué ingredientes tiene Hamburguesa clásica? Respuesta: lleva carne de res, pan brioche, queso cheddar, lechuga y tomate."
+        }
+      ]
+    ]
+  },
+  {
+    "id": 2,
+    "tipo": "hecho",
+    "pregunta": "¿Cuánto cuesta el salmón a la plancha?",
+    "idioma": null,
+    "respuesta_esperada": "45.000 pesos colombianos.",
+    "claves_respuesta": [
+      "45.000"
+    ],
+    "pasajes": [
+      [
+        {
+          "doc": "salmon_plancha:descripcion:es",
+          "texto": "El precio de referencia es de 45.000 pesos colombianos."
+        },
+        {
+          "doc": "salmon_plancha:faq:es",
+          "texto": "¿Cuánto cuesta Salmón a la plancha? Respuesta: el precio de referencia es de 45.000 pesos colombianos."
+        }
+      ]
+    ]
+  },
+  {
+    "id": 3,
+    "tipo": "hecho",
+    "pregunta": "¿Qué bebida se prepara con crema de coco?",
+    "idioma": null,
+    "respuesta_esperada": "La limonada de coco.",
+    "claves_respuesta": [
+      "limonada"
+    ],
+    "pasajes": [
+      [
+        {
+          "doc": "limonada_coco:descripcion:es",
+          "texto": "Se prepara con limón, crema de coco, hielo y azúcar."
+        },
+        {
+          "doc": "limonada_coco:faq:es",
+          "texto": "¿Qué ingredientes tiene Limonada de coco? Respuesta: lleva limón, crema de coco, hielo y azúcar."
+        },
+        {
+          "doc": "guia_bebidas_postres:guia:es",
+          "texto": "Limonada de coco. Se prepara con limón, crema de coco, hielo y azúcar."
+        }
+      ]
+    ]
+  },
+  {
+    "id": 4,
+    "tipo": "varios_parrafos",
+    "pregunta": "¿Qué platos son aptos para celíacos?",
+    "idioma": null,
+    "respuesta_esperada": "Sin ingredientes con gluten en la receta base: Bandeja paisa, Sancocho de gallina, Ajiaco santafereño, Tacos de pollo, Salmón a la plancha, Pechuga a la plancha, Ensalada mediterránea, Empanadas de carne, Arepa con queso, Papas fritas, Limonada de coco y Jugo de mora. Papas fritas y empanadas tienen riesgo de contaminación cruzada por la freidora compartida.",
+    "claves_respuesta": [
+      "sancocho",
+      "ajiaco",
+      "salmón",
+      "arepa"
+    ],
+    "pasajes": [
+      [
+        {
+          "doc": "politica_alergenos:guia:es",
+          "texto": "Platos fuertes y sopas sin ingredientes con gluten en la receta base: Bandeja paisa, Sancocho de gallina, Ajiaco santafereño, Tacos de pollo, Salmón a la plancha y Pechuga a la plancha."
+        }
+      ],
+      [
+        {
+          "doc": "politica_alergenos:guia:es",
+          "texto": "Entradas, ensaladas y bebidas sin ingredientes con gluten en la receta base: Ensalada mediterránea, Empanadas de carne, Arepa con queso, Papas fritas, Limonada de coco y Jugo de mora."
+        }
+      ],
+      [
+        {
+          "doc": "politica_alergenos:guia:es",
+          "texto": "Las papas fritas y las empanadas se fríen en el mismo aceite, por lo que existe riesgo de contaminación cruzada y se debe informar al cliente antes de servirlas a una persona celíaca."
+        }
+      ]
+    ]
+  },
+  {
+    "id": 5,
+    "tipo": "varios_parrafos",
+    "pregunta": "¿Qué deben hacer el mesero y la cocina cuando un cliente tiene una alergia?",
+    "idioma": null,
+    "respuesta_esperada": "El mesero anota ALERGIA en la comanda y avisa en persona al jefe de cocina; la cocina revisa la ficha, usa utensilios limpios y entrega en plato marcado.",
+    "claves_respuesta": [
+      "ALERGIA",
+      "jefe de cocina",
+      "utensilios"
+    ],
+    "pasajes": [
+      [
+        {
+          "doc": "politica_alergenos:guia:es",
+          "texto": "Cuando un cliente informa una alergia, el mesero debe anotarla en la comanda con la palabra ALERGIA en mayúsculas y avisar en persona al jefe de cocina antes de enviar el pedido."
+        }
+      ],
+      [
+        {
+          "doc": "politica_alergenos:guia:es",
+          "texto": "Al recibir una comanda con alergia, el jefe de cocina revisa la ficha del producto, prepara el plato con utensilios limpios y lo entrega en un plato marcado."
+        }
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "tipo": "comparacion",
+    "pregunta": "¿Qué es más barato, la pizza margarita o la pizza pepperoni?",
+    "idioma": null,
+    "respuesta_esperada": "La pizza margarita (28.000) es más barata que la pepperoni (32.000).",
+    "claves_respuesta": [
+      "margarita",
+      "28.000"
+    ],
+    "pasajes": [
+      [
+        {
+          "doc": "pizza_margarita:descripcion:es",
+          "texto": "El precio de referencia es de 28.000 pesos colombianos."
+        },
+        {
+          "doc": "pizza_margarita:faq:es",
+          "texto": "¿Cuánto cuesta Pizza margarita? Respuesta: el precio de referencia es de 28.000 pesos colombianos."
+        }
+      ],
+      [
+        {
+          "doc": "pizza_pepperoni:descripcion:es",
+          "texto": "El precio de referencia es de 32.000 pesos colombianos."
+        },
+        {
+          "doc": "pizza_pepperoni:faq:es",
+          "texto": "¿Cuánto cuesta Pizza pepperoni? Respuesta: el precio de referencia es de 32.000 pesos colombianos."
+        }
+      ]
+    ]
+  },
+  {
+    "id": 7,
+    "tipo": "comparacion",
+    "pregunta": "¿Qué tarda más en prepararse, el sancocho de gallina o el ajiaco santafereño?",
+    "idioma": null,
+    "respuesta_esperada": "El sancocho de gallina (40 minutos) tarda más que el ajiaco (35 minutos).",
+    "claves_respuesta": [
+      "sancocho",
+      "40"
+    ],
+    "pasajes": [
+      [
+        {
+          "doc": "sancocho_gallina:descripcion:es",
+          "texto": "Su tiempo de preparación aproximado es de 40 minutos."
+        },
+        {
+          "doc": "sancocho_gallina:faq:es",
+          "texto": "¿Cuánto tarda en prepararse Sancocho de gallina? Respuesta: tarda aproximadamente 40 minutos."
+        },
+        {
+          "doc": "guia_cocina:guia:es",
+          "texto": "Sancocho de gallina: 40 minutos."
+        }
+      ],
+      [
+        {
+          "doc": "ajiaco_santafereno:descripcion:es",
+          "texto": "Su tiempo de preparación aproximado es de 35 minutos."
+        },
+        {
+          "doc": "ajiaco_santafereno:faq:es",
+          "texto": "¿Cuánto tarda en prepararse Ajiaco santafereño? Respuesta: tarda aproximadamente 35 minutos."
+        },
+        {
+          "doc": "guia_cocina:guia:es",
+          "texto": "Ajiaco santafereño: 35 minutos."
+        }
+      ]
+    ]
+  },
+  {
+    "id": 8,
+    "tipo": "filtro_idioma",
+    "pregunta": "Which dessert is served with vanilla ice cream?",
+    "idioma": "en",
+    "respuesta_esperada": "Brownie with ice cream.",
+    "claves_respuesta": [
+      "brownie"
+    ],
+    "pasajes": [
+      [
+        {
+          "doc": "brownie_helado:descripcion:en",
+          "texto": "It is made with chocolate, flour, egg, butter and vanilla ice cream."
+        }
+      ]
+    ]
+  },
+  {
+    "id": 9,
+    "tipo": "filtro_idioma",
+    "pregunta": "What must the waiter do when a customer reports an allergy?",
+    "idioma": "en",
+    "respuesta_esperada": "Write ALLERGY on the order ticket and tell the head chef in person before sending the order.",
+    "claves_respuesta": [
+      "ALLERGY",
+      "head chef"
+    ],
+    "pasajes": [
+      [
+        {
+          "doc": "politica_alergenos:guia:en",
+          "texto": "When a customer reports an allergy, the waiter must write the word ALLERGY in capital letters on the order ticket and tell the head chef in person before sending the order."
+        }
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "tipo": "sin_respuesta",
+    "pregunta": "¿El restaurante tiene parqueadero para clientes?",
+    "idioma": null,
+    "respuesta_esperada": "No hay información en el corpus.",
+    "claves_respuesta": [
+      "no hay informacion"
+    ],
+    "pasajes": []
+  }
+]
